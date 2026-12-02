@@ -1,8 +1,10 @@
 """Shared helpers: scoring, team hierarchy, template matching and permissions."""
 
+import datetime
+
 import frappe
 from frappe import _
-from frappe.utils import add_days, add_months, cint, flt, getdate, today
+from frappe.utils import add_days, add_months, cint, flt, get_last_day, getdate, today
 
 HR_ROLES = {"System Manager", "Evaluation Admin"}
 # Can read every evaluation and cycle (read-only) but only edit their own team's.
@@ -19,6 +21,12 @@ PERFORMANCE_LEVELS = [
 	(0.01, "Unsatisfactory"),
 ]
 
+# Calendar periods: (first month, last month) of the year
+CALENDAR_PERIODS = {
+	"Q1": (1, 3), "Q2": (4, 6), "Q3": (7, 9), "Q4": (10, 12),
+	"H1": (1, 6), "H2": (7, 12), "Full Year": (1, 12),
+}
+# Older rolling presets, kept so existing cycles stay valid
 PERIOD_MONTHS = {"Last 3 Months": 3, "Last 6 Months": 6, "Last 12 Months": 12}
 
 
@@ -48,8 +56,13 @@ def get_employee_for_user(user=None):
 	return frappe.db.get_value("Employee", {"user_id": user, "status": "Active"}, "name")
 
 
-def period_dates(period, reference=None):
-	"""Return (from_date, to_date) for a period preset ending yesterday-inclusive today."""
+def period_dates(period, year=None, reference=None):
+	"""Return (from_date, to_date) for a calendar period (Q1–Q4, H1/H2, Full Year) of `year`,
+	or for an older rolling preset ending today."""
+	if period in CALENDAR_PERIODS:
+		year = cint(year) or getdate(reference or today()).year
+		first, last = CALENDAR_PERIODS[period]
+		return datetime.date(year, first, 1), get_last_day(datetime.date(year, last, 1))
 	months = PERIOD_MONTHS.get(period)
 	if not months:
 		return None, None

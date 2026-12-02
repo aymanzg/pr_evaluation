@@ -4,9 +4,10 @@
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import cint, flt, getdate
+from frappe.utils import cint, flt, getdate, nowdate
 
 from pr_evaluation.utils import (
+	CALENDAR_PERIODS,
 	can_evaluate,
 	employee_role,
 	ensure_evaluator,
@@ -21,7 +22,11 @@ from pr_evaluation.utils import (
 class EvaluationCycle(Document):
 	def validate(self):
 		ensure_evaluator(self)
-		if self.period and self.period != "Custom" and (not self.from_date or not self.to_date):
+		if self.period in CALENDAR_PERIODS:
+			# calendar periods always follow the chosen year
+			self.period_year = cint(self.period_year) or getdate(self.from_date or nowdate()).year
+			self.from_date, self.to_date = period_dates(self.period, self.period_year)
+		elif self.period and self.period != "Custom" and (not self.from_date or not self.to_date):
 			self.from_date, self.to_date = period_dates(self.period)
 		if getdate(self.from_date) > getdate(self.to_date):
 			frappe.throw(_("From Date cannot be after To Date."))

@@ -16,15 +16,22 @@ frappe.ui.form.on("Evaluation Cycle", {
 	},
 
 	period(frm) {
-		const months = { "Last 3 Months": 3, "Last 6 Months": 6, "Last 12 Months": 12 }[frm.doc.period];
-		if (!months) return;
-		const to = frappe.datetime.get_today();
-		frm.set_value("to_date", to);
-		frm.set_value("from_date", frappe.datetime.add_days(frappe.datetime.add_months(to, -months), 1));
+		const ranges = { Q1: [1, 3], Q2: [4, 6], Q3: [7, 9], Q4: [10, 12], H1: [1, 6], H2: [7, 12], "Full Year": [1, 12] };
+		const r = ranges[frm.doc.period];
+		if (!r) return;
+		const year = frm.doc.period_year || new Date().getFullYear();
+		if (!frm.doc.period_year) frm.set_value("period_year", year);
+		const pad = (n) => String(n).padStart(2, "0");
+		frm.set_value("from_date", `${year}-${pad(r[0])}-01`);
+		frm.set_value("to_date", `${year}-${pad(r[1])}-${pad(new Date(year, r[1], 0).getDate())}`);
 		if (!frm.doc.cycle_name || frm.doc.__auto_name) {
 			frm.doc.__auto_name = 1;
-			frm.set_value("cycle_name", `${__(frm.doc.period)} — ${frappe.datetime.str_to_user(to)}`);
+			frm.set_value("cycle_name", `${__(frm.doc.period)} ${year}`);
 		}
+	},
+
+	period_year(frm) {
+		frm.trigger("period");
 	},
 
 	refresh(frm) {

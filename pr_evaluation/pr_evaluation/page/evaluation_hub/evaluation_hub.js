@@ -239,7 +239,9 @@ class EvaluationHub {
 			frappe.msgprint(__("You have no team members (no employees report to you in the Employee record)."));
 			return;
 		}
-		const presets = d.period_presets;
+		const year = new Date().getFullYear();
+		const presets = d.period_presets[year] || {};
+		const startPeriod = `Q${Math.floor(new Date().getMonth() / 3) + 1}`;
 		const selected = new Set(preselect || d.team.filter((e) => !e.last || e.last.docstatus === 1).filter((e) => e.direct).map((e) => e.name));
 		const today = frappe.datetime.get_today();
 
@@ -249,29 +251,24 @@ class EvaluationHub {
 			fields: [
 				{
 					fieldname: "period", fieldtype: "Select", label: __("Evaluation Period"), reqd: 1,
-					options: [
-						{ value: "Last 3 Months", label: __("Last 3 Months") },
-						{ value: "Last 6 Months", label: __("Last 6 Months") },
-						{ value: "Last 12 Months", label: __("Last 12 Months") },
-						{ value: "Custom", label: __("Custom") },
-					],
-					default: "Last 3 Months",
+					options: ["Q1", "Q2", "Q3", "Q4", "H1", "H2", "Full Year", "Custom"].map((v) => ({ value: v, label: __(v) })),
+					default: startPeriod,
 					change: () => {
 						const p = dialog.get_value("period");
 						if (presets[p]) {
 							dialog.set_value("from_date", presets[p][0]);
 							dialog.set_value("to_date", presets[p][1]);
 						}
-						dialog.set_value("cycle_name", `${__(p)} — ${frappe.datetime.str_to_user(today)}`);
+						dialog.set_value("cycle_name", p === "Custom" ? __("Custom") : `${__(p)} ${year}`);
 					},
 				},
 				{ fieldtype: "Column Break" },
-				{ fieldname: "from_date", fieldtype: "Date", label: __("From Date"), reqd: 1, default: presets["Last 3 Months"][0] },
+				{ fieldname: "from_date", fieldtype: "Date", label: __("From Date"), reqd: 1, default: presets[startPeriod][0] },
 				{ fieldtype: "Column Break" },
-				{ fieldname: "to_date", fieldtype: "Date", label: __("To Date"), reqd: 1, default: presets["Last 3 Months"][1] },
+				{ fieldname: "to_date", fieldtype: "Date", label: __("To Date"), reqd: 1, default: presets[startPeriod][1] },
 				{ fieldtype: "Section Break" },
 				{ fieldname: "cycle_name", fieldtype: "Data", label: __("Cycle Name"), reqd: 1,
-					default: `${__("Last 3 Months")} — ${frappe.datetime.str_to_user(today)}` },
+					default: `${__(startPeriod)} ${year}` },
 				{ fieldtype: "Section Break", label: __("Employees to Evaluate") },
 				{ fieldname: "team_html", fieldtype: "HTML" },
 			],
@@ -292,6 +289,7 @@ class EvaluationHub {
 					args: {
 						cycle_name: values.cycle_name,
 						period: values.period,
+						period_year: values.period === "Custom" ? null : year,
 						from_date: values.from_date,
 						to_date: values.to_date,
 						employees: rows,

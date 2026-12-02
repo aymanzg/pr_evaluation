@@ -15,6 +15,7 @@
   "evaluator_user",
   "column_break_1",
   "period",
+  "period_year",
   "from_date",
   "to_date",
   "status",
@@ -69,8 +70,15 @@
    "fieldname": "period",
    "fieldtype": "Select",
    "label": "Period",
-   "options": "Last 3 Months\nLast 6 Months\nLast 12 Months\nCustom",
-   "default": "Last 3 Months"
+   "options": "Q1\nQ2\nQ3\nQ4\nH1\nH2\nFull Year\nCustom\nLast 3 Months\nLast 6 Months\nLast 12 Months",
+   "default": "Q1"
+  },
+  {
+   "fieldname": "period_year",
+   "fieldtype": "Int",
+   "label": "Year",
+   "depends_on": "eval:!['Custom', 'Last 3 Months', 'Last 6 Months', 'Last 12 Months'].includes(doc.period)",
+   "non_negative": 1
   },
   {
    "fieldname": "from_date",

@@ -15,6 +15,7 @@ from pr_evaluation.utils import (
 	can_view_all,
 	is_hr,
 	period_dates,
+	CALENDAR_PERIODS,
 )
 
 LEVEL_ORDER = [lvl for _, lvl in PERFORMANCE_LEVELS]
@@ -27,6 +28,12 @@ def _resolve_evaluator(evaluator=None):
 			frappe.throw(_("Only HR can view another manager's team."), frappe.PermissionError)
 		return evaluator
 	return me
+
+
+def _period_presets():
+	"""{year: {period: [from, to]}} for last year and this year."""
+	year = getdate(nowdate()).year
+	return {y: {p: [str(d) for d in period_dates(p, y)] for p in CALENDAR_PERIODS} for y in (year - 1, year)}
 
 
 def _scope_filters(scope=None):
@@ -87,9 +94,7 @@ def boot():
 			fields=["name", "label", "label_ar", "point_type", "icon", "color", "description", "description_ar"],
 			order_by="sort_order asc, label asc",
 		),
-		"period_presets": {
-			p: [str(d) for d in period_dates(p)] for p in ("Last 3 Months", "Last 6 Months", "Last 12 Months")
-		},
+		"period_presets": _period_presets(),
 	}
 
 
@@ -137,9 +142,7 @@ def get_dashboard(evaluator=None):
 		"templates": frappe.get_all(
 			"Evaluation Template", filters={"is_active": 1, "template_type": "Role"}, pluck="name", order_by="name asc"
 		),
-		"period_presets": {
-			p: [str(d) for d in period_dates(p)] for p in ("Last 3 Months", "Last 6 Months", "Last 12 Months")
-		},
+		"period_presets": _period_presets(),
 	}
 	if not evaluator:
 		return data
@@ -210,7 +213,7 @@ def get_dashboard(evaluator=None):
 
 
 @frappe.whitelist()
-def start_cycle(cycle_name, from_date, to_date, employees, period="Custom", evaluator=None):
+def start_cycle(cycle_name, from_date, to_date, employees, period="Custom", evaluator=None, period_year=None):
 	"""Create an Evaluation Cycle for the selected team members and their draft evaluations."""
 	evaluator = _resolve_evaluator(evaluator)
 	if not evaluator:
@@ -225,6 +228,7 @@ def start_cycle(cycle_name, from_date, to_date, employees, period="Custom", eval
 			"cycle_name": cycle_name,
 			"evaluator": evaluator,
 			"period": period,
+			"period_year": cint(period_year) or None,
 			"from_date": from_date,
 			"to_date": to_date,
 			"employees": [

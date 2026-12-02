@@ -15,19 +15,37 @@ const error = ref(null)
 const step = ref(1)
 const busy = ref(false)
 
-const period = ref('Last 3 Months')
+const THIS_YEAR = new Date().getFullYear()
+const period = ref(`Q${Math.floor(new Date().getMonth() / 3) + 1}`)
+const year = ref(THIS_YEAR)
 const fromDate = ref('')
 const toDate = ref('')
 const cycleName = ref('')
 const nameTouched = ref(false)
 const picks = ref({}) // employee -> { on, template }
 
-const PERIODS = [
-  ['Last 3 Months', 3],
-  ['Last 6 Months', 6],
-  ['Last 12 Months', 12],
-  ['Custom', null],
+const PERIOD_GROUPS = [
+  ['Quarters', ['Q1', 'Q2', 'Q3', 'Q4']],
+  ['Halves', ['H1', 'H2']],
+  ['Year', ['Full Year', 'Custom']],
 ]
+const RANGES = { Q1: [0, 2], Q2: [3, 5], Q3: [6, 8], Q4: [9, 11], H1: [0, 5], H2: [6, 11], 'Full Year': [0, 11] }
+const pad = (n) => String(n).padStart(2, '0')
+function rangeOf(p, y) {
+  const r = RANGES[p]
+  if (!r) return null
+  const last = new Date(y, r[1] + 1, 0).getDate()
+  return [`${y}-${pad(r[0] + 1)}-01`, `${y}-${pad(r[1] + 1)}-${pad(last)}`]
+}
+function monthSpan(p) {
+  const r = RANGES[p]
+  if (!r) return t('Pick dates')
+  const f = new Intl.DateTimeFormat(lang.value === 'ar' ? 'ar-u-ca-gregory-nu-latn' : 'en', { month: 'short' })
+  const m = (i) => f.format(new Date(2026, i, 1))
+  return `${m(r[0])} – ${m(r[1])}`
+}
+const today = new Date().toISOString().slice(0, 10)
+const notEnded = computed(() => period.value !== 'Custom' && toDate.value > today)
 
 async function load() {
   try {
@@ -41,7 +59,7 @@ async function load() {
         basis: 'Role',
       }
     }
-    setPeriod('Last 3 Months')
+    setPeriod(period.value)
   } catch (e) {
     error.value = e.message
   }
@@ -50,12 +68,19 @@ onMounted(load)
 
 function setPeriod(p) {
   period.value = p
-  const preset = data.value?.period_presets?.[p]
-  if (preset) {
-    fromDate.value = preset[0]
-    toDate.value = preset[1]
+  const r = rangeOf(p, year.value)
+  if (r) [fromDate.value, toDate.value] = r
+  if (!nameTouched.value) {
+    cycleName.value = r ? `${t(p)} ${year.value}` : `${t('Custom')} — ${fmtDate(fromDate.value)} → ${fmtDate(toDate.value)}`
   }
-  if (!nameTouched.value) cycleName.value = `${t(p)} — ${fmtDate(toDate.value || new Date().toISOString().slice(0, 10))}`
+}
+function setYear(y) {
+  year.value = y
+  setPeriod(period.value)
+}
+function editDates() {
+  period.value = 'Custom'
+  if (!nameTouched.value) cycleName.value = `${t('Custom')} — ${fmtDate(fromDate.value)} → ${fmtDate(toDate.value)}`
 }
 watch(lang, () => setPeriod(period.value))
 
@@ -87,6 +112,7 @@ async function start() {
     const res = await call('start_cycle', {
       cycle_name: cycleName.value.trim(),
       period: period.value,
+      period_year: period.value === 'Custom' ? null : year.value,
       from_date: fromDate.value,
       to_date: toDate.value,
       evaluator: store.evaluator,
@@ -135,27 +161,39 @@ const STEPS = [
     </ol>
 
     <!-- step 1 -->
-    <section v-if="step === 1" class="card p-6">
-      <h2 class="mb-4 text-lg font-bold">{{ t('Evaluation period') }}</h2>
-      <div class="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        <button
-          v-for="p in PERIODS" :key="p[0]" @click="setPeriod(p[0])"
-          class="rounded-2xl border-2 p-4 text-start transition"
-          :class="period === p[0] ? 'border-brand bg-brand/5' : 'border-line hover:border-brand/40'"
-        >
-          <div class="tnum text-2xl font-bold">{{ p[1] || '…' }}</div>
-          <div class="mt-1 text-xs text-muted">{{ t(p[0]) }}</div>
-        </button>
+    <section v-if="step === 1" class="card p-5 sm:p-6">
+      <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
+        <h2 class="text-lg font-bold">{{ t('Evaluation period') }}</h2>
+        <div class="seg">
+          <button v-for="y in [THIS_YEAR - 1, THIS_YEAR]" :key="y" class="tnum" :class="{ on: year === y }" @click="setYear(y)">{{ y }}</button>
+        </div>
+      </div>
+      <div class="space-y-4">
+        <div v-for="g in PERIOD_GROUPS" :key="g[0]">
+          <p class="mb-2 text-xs font-semibold text-muted">{{ t(g[0]) }}</p>
+          <div class="grid gap-2" :class="g[1].length === 4 ? 'grid-cols-2 sm:grid-cols-4' : 'grid-cols-2'">
+            <button
+              v-for="p in g[1]" :key="p" @click="setPeriod(p)"
+              class="rounded-2xl border-2 px-4 py-3 text-start transition"
+              :class="period === p ? 'border-brand bg-brand/5' : 'border-line hover:border-brand/40'"
+            >
+              <div class="text-sm font-bold">{{ t(p) }}</div>
+              <div class="mt-0.5 text-xs text-muted">{{ monthSpan(p) }}</div>
+            </button>
+          </div>
+        </div>
       </div>
       <div class="mt-5 grid gap-4 sm:grid-cols-2">
-        <label><span class="label">{{ t('From date') }}</span><input type="date" class="input" v-model="fromDate" @input="period = 'Custom'" /></label>
-        <label><span class="label">{{ t('To date') }}</span><input type="date" class="input" v-model="toDate" @input="period = 'Custom'" /></label>
+        <label><span class="label">{{ t('From date') }}</span><input type="date" class="input" v-model="fromDate" @input="editDates" /></label>
+        <label><span class="label">{{ t('To date') }}</span><input type="date" class="input" v-model="toDate" @input="editDates" /></label>
       </div>
       <label class="mt-4 block">
         <span class="label">{{ t('Cycle name') }}</span>
         <input class="input" v-model="cycleName" @input="nameTouched = true" />
       </label>
-      <p v-if="days" class="tnum mt-3 text-xs text-muted">{{ days }} {{ lang === 'ar' ? 'يوماً' : 'days' }}</p>
+      <p v-if="days" class="tnum mt-3 text-xs text-muted">
+        {{ days }} {{ lang === 'ar' ? 'يوماً' : 'days' }}<span v-if="notEnded" class="text-[var(--l2)]"> · {{ t('This period has not ended yet.') }}</span>
+      </p>
     </section>
 
     <!-- step 2 -->
