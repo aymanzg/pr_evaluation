@@ -1,0 +1,87 @@
+{
+ "actions": [],
+ "creation": "2026-12-02 21:00:00.000000",
+ "modified": "2026-12-02 21:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "module": "PR Evaluation",
+ "name": "Evaluation Action Item",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "field_order": [
+  "criterion",
+  "rating",
+  "evidence",
+  "action",
+  "owner_name",
+  "deadline",
+  "review_date",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "criterion",
+   "fieldtype": "Data",
+   "label": "Criterion (Low Score)",
+   "in_list_view": 1,
+   "columns": 2,
+   "reqd": 1
+  },
+  {
+   "fieldname": "rating",
+   "fieldtype": "Data",
+   "label": "Rating",
+   "read_only": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "evidence",
+   "fieldtype": "Small Text",
+   "label": "Evidence",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "action",
+   "fieldtype": "Small Text",
+   "label": "Action / Support",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "owner_name",
+   "fieldtype": "Data",
+   "label": "Owner",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "deadline",
+   "fieldtype": "Date",
+   "label": "Deadline",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "review_date",
+   "fieldtype": "Date",
+   "label": "Review Date",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Open\nIn Progress\nDone",
+   "default": "Open"
+  }
+ ],
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "links": [],
+ "istable": 1,
+ "editable_grid": 1
+}

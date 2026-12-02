@@ -1,0 +1,66 @@
+{
+ "actions": [],
+ "creation": "2026-12-02 21:00:00.000000",
+ "modified": "2026-12-02 21:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "module": "PR Evaluation",
+ "name": "Employee Evaluation Rating",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "field_order": [
+  "criterion",
+  "rating",
+  "weight",
+  "evidence",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "criterion",
+   "fieldtype": "Data",
+   "label": "Criterion",
+   "reqd": 1,
+   "in_list_view": 1,
+   "columns": 3,
+   "read_only": 1
+  },
+  {
+   "fieldname": "rating",
+   "fieldtype": "Select",
+   "label": "Rating",
+   "options": "\nN/A\n1\n2\n3\n4\n5",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "weight",
+   "fieldtype": "Float",
+   "label": "Weight",
+   "default": "1",
+   "in_list_view": 1,
+   "columns": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "evidence",
+   "fieldtype": "Small Text",
+   "label": "Evidence / Comment",
+   "in_list_view": 1,
+   "columns": 4
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "What to Evaluate",
+   "read_only": 1
+  }
+ ],
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "links": [],
+ "istable": 1,
+ "editable_grid": 1
+}

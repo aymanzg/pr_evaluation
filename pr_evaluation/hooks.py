@@ -253,3 +253,30 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+# ---------------------------------------------------------------- PR Evaluation
+after_install = "pr_evaluation.setup.install.after_install"
+app_include_css = "/assets/pr_evaluation/css/pr_evaluation.css"
+
+permission_query_conditions = {
+	"Employee Evaluation": "pr_evaluation.utils.evaluation_query_conditions",
+	"Evaluation Cycle": "pr_evaluation.utils.cycle_query_conditions",
+}
+
+has_permission = {
+	"Employee Evaluation": "pr_evaluation.utils.evaluation_has_permission",
+	"Evaluation Cycle": "pr_evaluation.utils.cycle_has_permission",
+}
+
+add_to_apps_screen = [
+	{
+		"name": "pr_evaluation",
+		"logo": "/assets/pr_evaluation/images/logo.svg",
+		"title": "Evaluations",
+		"route": "/evaluation",
+	}
+]
+
+website_route_rules = [
+	{"from_route": "/evaluation/<path:app_path>", "to_route": "evaluation"},
+]

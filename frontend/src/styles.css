@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --canvas: #f3f6fd;
+  --panel: #ffffff;
+  --ink-main: #1f1c2e;
+  --ink-soft: #4a4a4a;
+  --line: #e9ebf0;
+  --hover: #f7f8fc;
+  --field: #f3f5fa;
+  --rail-hover: #c3cff4;
+  --rail-active: #1f1c2e;
+  --muted: #8a8f9c;
+  --l5: #0f9d58;
+  --l4: #34a853;
+  --l3: #e0a100;
+  --l2: #f57c00;
+  --l1: #d93025;
+  --lna: #8a8f9c;
+}
+.dark {
+  color-scheme: dark;
+  --canvas: #111827;
+  --panel: #1f2937;
+  --ink-main: #ffffff;
+  --ink-soft: rgba(255, 255, 255, 0.8);
+  --line: rgba(255, 255, 255, 0.1);
+  --hover: #243244;
+  --field: #263244;
+  --rail-hover: rgba(195, 207, 244, 0.1);
+  --rail-active: rgba(195, 207, 244, 0.2);
+  --muted: #9aa3b2;
+}
+
+html,
+body {
+  @apply bg-canvas text-ink antialiased;
+}
+[dir='rtl'] .font-sans,
+[dir='rtl'] body {
+  font-family: 'IBM Plex Sans Arabic', 'DM Sans', system-ui, sans-serif;
+}
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+.ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.card {
+  @apply rounded-panel bg-panel;
+}
+.skeleton {
+  @apply animate-pulse rounded-xl bg-line;
+}
+.btn {
+  @apply inline-flex h-10 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-panel px-4 text-sm font-medium text-ink shadow-pill transition hover:bg-hover focus:outline-none focus-visible:ring-2 focus-visible:ring-brand/40 disabled:cursor-not-allowed disabled:opacity-50 dark:shadow-none dark:ring-1 dark:ring-white/10;
+}
+.btn-primary {
+  @apply bg-brand text-white hover:bg-brand/90 dark:ring-0;
+}
+.btn-dark {
+  @apply bg-[#1f1c2e] text-white hover:bg-[#1f1c2e]/90 dark:bg-white dark:text-[#1f1c2e];
+}
+.btn-danger {
+  @apply text-[var(--l1)];
+}
+.btn-sm {
+  @apply h-8 px-3 text-xs;
+}
+.icon-btn {
+  @apply grid h-9 w-9 place-items-center rounded-full text-ink transition hover:bg-[var(--rail-hover)];
+}
+.input {
+  @apply h-10 w-full rounded-xl border border-transparent bg-field px-3 text-sm text-ink outline-none transition placeholder:text-muted focus:border-brand/50 focus:bg-panel;
+}
+textarea.input {
+  @apply h-auto py-2 leading-relaxed;
+}
+.label {
+  @apply mb-1.5 block text-xs font-medium text-muted;
+}
+.chip {
+  @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+}
+.menu {
+  @apply absolute z-30 mt-2 min-w-[14rem] rounded-2xl border border-line bg-panel p-1.5 shadow-xl;
+}
+.menu-item {
+  @apply flex w-full items-center gap-2 rounded-xl px-3 py-2 text-start text-sm text-ink hover:bg-[var(--rail-hover)];
+}
+.seg {
+  @apply inline-flex gap-1 rounded-full bg-field p-1;
+}
+.seg > button {
+  @apply rounded-full px-3 py-1.5 text-xs font-medium text-muted transition;
+}
+.seg > button.on {
+  @apply bg-panel text-ink shadow-pill dark:shadow-none;
+}
+th {
+  @apply whitespace-nowrap px-5 py-3 text-start text-xs font-medium text-ink2 opacity-70;
+}
+td {
+  @apply px-5 py-3 text-sm;
+}
+.lvl-5 { --lc: var(--l5); }
+.lvl-4 { --lc: var(--l4); }
+.lvl-3 { --lc: var(--l3); }
+.lvl-2 { --lc: var(--l2); }
+.lvl-1 { --lc: var(--l1); }
+.lvl-na { --lc: var(--lna); }
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.15s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}

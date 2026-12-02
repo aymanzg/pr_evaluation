@@ -1,0 +1,199 @@
+Evaluation Hub,مركز التقييم
+Evaluations,التقييمات
+Employee Evaluation,تقييم موظف
+Evaluation Cycle,دورة تقييم
+Evaluation Template,قالب التقييم
+Evaluation Settings,إعدادات التقييم
+Evaluation Analysis,تحليل التقييمات
+Performance Evaluation,تقييم الأداء
+New Evaluation,تقييم جديد
+Start Evaluation,بدء التقييم
+Evaluation Period,فترة التقييم
+Last 3 Months,آخر 3 أشهر
+Last 6 Months,آخر 6 أشهر
+Last 12 Months,آخر 12 شهراً
+Custom,مخصص
+Cycle Name,اسم الدورة
+Employees to Evaluate,الموظفون المراد تقييمهم
+Select all,تحديد الكل
+Clear,مسح
+— choose template —,— اختر القالب —
+has a draft evaluation,لديه تقييم مسودة
+No designation,بدون مسمى وظيفي
+Team Members,أعضاء الفريق
+Drafts in Progress,مسودات قيد العمل
+Submitted This Year,المعتمدة هذا العام
+Average Score,متوسط الدرجة
+My Team,فريقي
+All,الكل
+Direct,مباشر
+Not Evaluated / Draft,غير مقيَّم / مسودة
+Below Expectations,دون التوقعات
+No team members in this view.,لا يوجد أعضاء في هذا العرض.
+Evaluation Cycles,دورات التقييم
+View all,عرض الكل
+No cycles yet. Click New Evaluation to start one.,لا توجد دورات بعد. اضغط تقييم جديد للبدء.
+This Year's Distribution,توزيع هذا العام
+Not evaluated,لم يُقيَّم
+Draft,مسودة
+Continue,متابعة
+Evaluate,تقييم
+View Last,عرض الأخير
+No template,لا يوجد قالب
+indirect,غير مباشر
+Avg,متوسط
+{0} of {1} submitted,{0} من {1} معتمد
+{0} evaluation(s) created,تم إنشاء {0} تقييم
+{0} evaluation(s) created.,تم إنشاء {0} تقييم.
+Some employees were skipped,تم تخطي بعض الموظفين
+Skipped:,تم التخطي:
+Creating evaluations…,جاري إنشاء التقييمات…
+Select at least one employee.,اختر موظفاً واحداً على الأقل.
+Choose a role template for every selected employee.,اختر قالب الدور لكل موظف محدد.
+No employee record,لا يوجد سجل موظف
+"Your user is not linked to an active Employee, so there is no team to evaluate.",مستخدمك غير مرتبط بسجل موظف نشط، لذلك لا يوجد فريق لتقييمه.
+You have no team members (no employees report to you in the Employee record).,ليس لديك أعضاء فريق (لا يوجد موظفون يتبعون لك في سجل الموظف).
+Rate your team against role-based criteria (1–5). Weights: role {0}% · behavioral {1}%,قيّم فريقك وفق معايير الدور (1–5). الأوزان: الدور {0}% · السلوكيات {1}%
+Role Templates,قوالب الأدوار
+All Evaluations,كل التقييمات
+Settings,الإعدادات
+Manager,المدير
+Outstanding,متميز
+Strong,قوي
+Meets Expectations,يلبي التوقعات
+Needs Improvement,يحتاج إلى تحسين
+Unsatisfactory,غير مرضٍ
+Not rated yet,لم يُقيَّم بعد
+No evidence,لا توجد أدلة
+No evidence for this period,لا توجد أدلة لهذه الفترة
+N/A,لا ينطبق
+Role Criteria,معايير الدور
+Behavioral,السلوكيات
+General Factors / Behavioral,العوامل العامة / السلوكية
+Percentage,النسبة
+Weight,الوزن
+{0} of {1} criteria rated,تم تقييم {0} من {1} معياراً
+Evidence / comment (required for ratings 1–2),الأدلة / التعليق (إلزامي للتقييم 1–2)
+Save the evaluation to load the criteria for this employee's role.,احفظ التقييم لتحميل معايير دور هذا الموظف.
+Reload Criteria from Templates,إعادة تحميل المعايير من القوالب
+Actions,إجراءات
+Open Cycle,فتح الدورة
+Rebuild the criteria from the selected templates? Ratings for criteria that still exist are kept.,إعادة بناء المعايير من القوالب المحددة؟ سيتم الاحتفاظ بتقييمات المعايير الموجودة.
+Ready to Submit,جاهز للاعتماد
+Get My Team,جلب فريقي
+Create Evaluations ({0}),إنشاء التقييمات ({0})
+Completed,مكتمل
+In Progress,قيد التنفيذ
+Rating,التقييم
+Rating Board,لوحة التقييم
+Criterion,المعيار
+What to Evaluate,ما يتم تقييمه
+Evidence / Comment,الأدلة / التعليق
+Evaluator (Manager),المقيِّم (المدير)
+Evaluator Name,اسم المقيِّم
+Evaluator,المقيِّم
+Role Template,قالب الدور
+Behavioral Template,القالب السلوكي
+Behavioral Criteria,المعايير السلوكية
+Result,النتيجة
+Overall Score (out of 5),الدرجة الكلية (من 5)
+Overall %,النسبة الكلية
+Overall,الكلي
+Performance Level,مستوى الأداء
+Role Score,درجة الدور
+Behavioral Score,الدرجة السلوكية
+Role Weight,وزن الدور
+Behavioral Weight,الوزن السلوكي
+Rated,مُقيَّم
+Not Rated Yet,لم يُقيَّم بعد
+Summary,الملخص
+Strengths,نقاط القوة
+Areas for Improvement,مجالات التحسين
+Manager's Notes (Development Plan),ملاحظات المدير (خطة التطوير)
+Action Plan,خطة العمل
+Criterion (Low Score),المعيار (درجة منخفضة)
+Evidence,الأدلة
+Action / Support,الإجراء / الدعم
+Owner,المسؤول
+Deadline,الموعد النهائي
+Review Date,تاريخ المراجعة
+Done,منجز
+Open,مفتوح
+Period,الفترة
+Team,الفريق
+Progress,التقدم
+Employees,الموظفون
+Score,الدرجة
+Status,الحالة
+Evaluation,التقييم
+Template Name,اسم القالب
+Type,النوع
+Role,دور
+Active,نشط
+Focus,التركيز
+Applies to Designations,ينطبق على المسميات الوظيفية
+Criteria,المعايير
+Total Weight,إجمالي الأوزان
+Score Weights,أوزان الدرجات
+Role Criteria Weight,وزن معايير الدور
+Rules,القواعد
+Low Score Threshold,حد الدرجة المنخفضة
+Review After (Days),المراجعة بعد (أيام)
+Fallback Role Template,قالب الدور الافتراضي
+Managers Can Evaluate Indirect Reports,يمكن للمدير تقييم التابعين غير المباشرين
+Prevent Overlapping Evaluations,منع تداخل فترات التقييم
+Employee Signature,توقيع الموظف
+Manager Signature,توقيع المدير
+Date,التاريخ
+View,العرض
+By Employee,حسب الموظف
+By Criterion,حسب المعيار
+Draft and Submitted,مسودة ومعتمد
+Level,المستوى
+Strong or Above,قوي فأعلى
+Rated 1–2,تقييم 1–2
+Rated 4–5,تقييم 4–5
+Average,المتوسط
+Section,القسم
+From,من
+To,إلى
+Incomplete Evaluation,تقييم غير مكتمل
+Evidence Required,الأدلة مطلوبة
+Action Plan Incomplete,خطة العمل غير مكتملة
+Please rate every criterion (or mark it N/A) before submitting. Missing: {0},يرجى تقييم كل معيار (أو اختيار لا ينطبق) قبل الاعتماد. الناقص: {0}
+Low ratings need written evidence. Add evidence for: {0},التقييمات المنخفضة تحتاج أدلة مكتوبة. أضف الأدلة لـ: {0}
+Complete the action (support / training) for each action plan row: {0},أكمل الإجراء (الدعم / التدريب) لكل بند في خطة العمل: {0}
+"{0} is not in your team (Reports To), so you cannot evaluate them.",{0} ليس ضمن فريقك (يتبع إلى)، لذلك لا يمكنك تقييمه.
+A manager cannot evaluate themselves.,لا يمكن للمدير تقييم نفسه.
+From Date cannot be after To Date.,لا يمكن أن يكون تاريخ البداية بعد تاريخ النهاية.
+{0} already has evaluation {1} for an overlapping period ({2} – {3}).,لدى {0} تقييم {1} لفترة متداخلة ({2} – {3}).
+"Your user is not linked to an active Employee record, so you cannot act as an evaluator.",مستخدمك غير مرتبط بسجل موظف نشط، لذلك لا يمكنك أن تكون مقيِّماً.
+You can only create evaluations as yourself.,يمكنك إنشاء التقييمات باسمك فقط.
+At least one criterion must have a rating.,يجب تقييم معيار واحد على الأقل.
+Row {0}: {1} is not in your team.,الصف {0}: {1} ليس ضمن فريقك.
+{0} (no role template),{0} (بدون قالب دور)
+Only HR can view another manager's team.,فقط الموارد البشرية يمكنها عرض فريق مدير آخر.
+Role Criteria Weight and Behavioral Weight must add up to 100%.,يجب أن يكون مجموع وزن معايير الدور والوزن السلوكي 100%.
+Open in Evaluations App,فتح في تطبيق التقييمات
+Evaluations App,تطبيق التقييمات
+Strength Points,نقاط القوة المختارة
+Improvement Points,مجالات التحسين المختارة
+Evaluation Feedback Point,نقطة ملاحظات التقييم
+Projects,المشاريع
+Project,المشروع
+Task,المهمة
+Evaluate By,التقييم حسب
+Project Tasks,مهام المشاريع
+Job Score (Role / Projects),درجة العمل (الدور / المشاريع)
+"Add at least one project task, or evaluate this employee by role.",أضف مهمة مشروع واحدة على الأقل، أو قيّم الموظف حسب الدور.
+"Choose a role template, or evaluate this employee by projects.",اختر قالب الدور، أو قيّم الموظف حسب المشاريع.
+Employee Information,بيانات الموظف
+Name,الاسم
+Position,المسمى الوظيفي
+Direct Manager,المدير المباشر
+Evaluation Score,نتيجة التقييم
+Behavioural Evaluation,التقييم السلوكي
+Job Responsibilities,المسؤوليات الوظيفية
+weight,الوزن
+Not rated,غير مقيّم
+Feedback,الملاحظات والتقييم النوعي

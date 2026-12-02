@@ -1,0 +1,143 @@
+{
+ "actions": [],
+ "creation": "2026-12-02 21:00:00.000000",
+ "modified": "2026-12-02 21:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "module": "PR Evaluation",
+ "name": "Evaluation Template",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "field_order": [
+  "template_name",
+  "template_type",
+  "column_break_1",
+  "is_active",
+  "department",
+  "section_focus",
+  "focus",
+  "designations",
+  "section_criteria",
+  "criteria",
+  "total_weight"
+ ],
+ "fields": [
+  {
+   "fieldname": "template_name",
+   "fieldtype": "Data",
+   "label": "Template Name",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "template_type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": "Role\nBehavioral\nProject",
+   "default": "Role",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "section_focus",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "focus",
+   "fieldtype": "Small Text",
+   "label": "Focus"
+  },
+  {
+   "fieldname": "designations",
+   "fieldtype": "Table MultiSelect",
+   "label": "Applies to Designations",
+   "options": "Evaluation Template Designation",
+   "depends_on": "eval:doc.template_type=='Role'"
+  },
+  {
+   "fieldname": "section_criteria",
+   "fieldtype": "Section Break",
+   "label": "Criteria"
+  },
+  {
+   "fieldname": "criteria",
+   "fieldtype": "Table",
+   "label": "Criteria",
+   "options": "Evaluation Template Criterion",
+   "reqd": 1
+  },
+  {
+   "fieldname": "total_weight",
+   "fieldtype": "Float",
+   "label": "Total Weight",
+   "read_only": 1
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "HR Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Evaluation Admin",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Employee",
+   "read": 1,
+   "print": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "links": [],
+ "autoname": "field:template_name",
+ "naming_rule": "By fieldname",
+ "title_field": "template_name",
+ "search_fields": "template_type,focus",
+ "show_title_field_in_link": 0
+}

@@ -1,0 +1,202 @@
+[
+ {
+  "point_type": "Strength",
+  "label": "Exceptional Problem Solver",
+  "label_ar": "حل المشكلات باحترافية",
+  "icon": "🧠",
+  "color": "#4CAF50",
+  "description": "Consistently demonstrates the ability to analyze complex situations, identify root causes, and develop effective, innovative solutions.",
+  "description_ar": "يُظهر باستمرار قدرة على تحليل المواقف المعقدة وتحديد الأسباب الجذرية وتطوير حلول فعّالة ومبتكرة.",
+  "sort_order": 1
+ },
+ {
+  "point_type": "Strength",
+  "label": "Strong Team Player",
+  "label_ar": "روح فريق عالية",
+  "icon": "🤝",
+  "color": "#2196F3",
+  "description": "Collaborates effectively with colleagues, contributes positively to team goals, and offers support and guidance to others when needed.",
+  "description_ar": "يتعاون بفاعلية مع زملائه ويساهم إيجابياً في أهداف الفريق ويقدم الدعم والتوجيه عند الحاجة.",
+  "sort_order": 2
+ },
+ {
+  "point_type": "Strength",
+  "label": "Highly Adaptable",
+  "label_ar": "مرونة عالية",
+  "icon": "🤸",
+  "color": "#FFC107",
+  "description": "Quickly adjusts to new technologies, processes, and changing priorities. Thrives in dynamic and fast-paced environments.",
+  "description_ar": "يتكيف بسرعة مع التقنيات والإجراءات الجديدة والأولويات المتغيرة، ويتألق في بيئات العمل السريعة.",
+  "sort_order": 3
+ },
+ {
+  "point_type": "Strength",
+  "label": "Excellent Communication Skills",
+  "label_ar": "مهارات تواصل ممتازة",
+  "icon": "🗣️",
+  "color": "#9C27B0",
+  "description": "Communicates ideas clearly and concisely, both verbally and in writing. Listens actively and ensures understanding across the team.",
+  "description_ar": "يوصل أفكاره بوضوح وإيجاز شفهياً وكتابياً، ويستمع بإنصات ويضمن الفهم المشترك داخل الفريق.",
+  "sort_order": 4
+ },
+ {
+  "point_type": "Strength",
+  "label": "Proactive & Self-Motivated",
+  "label_ar": "مبادر ومتحفز ذاتياً",
+  "icon": "🚀",
+  "color": "#FF5722",
+  "description": "Takes initiative without being prompted, anticipates potential issues, and actively seeks out opportunities for improvement and growth.",
+  "description_ar": "يبادر دون توجيه، ويتوقع المشكلات المحتملة، ويبحث عن فرص التحسين والنمو.",
+  "sort_order": 5
+ },
+ {
+  "point_type": "Strength",
+  "label": "Exceptional Customer Focus",
+  "label_ar": "تركيز استثنائي على العميل",
+  "icon": "💖",
+  "color": "#FF69B4",
+  "description": "Puts the customer at the center of all decisions, consistently exceeding expectations and building strong, lasting relationships.",
+  "description_ar": "يضع العميل في محور قراراته، ويتجاوز توقعاته باستمرار، ويبني علاقات قوية ودائمة.",
+  "sort_order": 6
+ },
+ {
+  "point_type": "Strength",
+  "label": "High-Quality Work Ethic",
+  "label_ar": "أخلاقيات عمل عالية الجودة",
+  "icon": "💪",
+  "color": "#6A5ACD",
+  "description": "Demonstrates a strong commitment to producing high-quality work, pays close attention to detail, and takes pride in their professional output.",
+  "description_ar": "يلتزم بتقديم عمل عالي الجودة، ويهتم بالتفاصيل، ويعتز بمخرجاته المهنية.",
+  "sort_order": 7
+ },
+ {
+  "point_type": "Strength",
+  "label": "Effective Leadership Potential",
+  "label_ar": "إمكانات قيادية واعدة",
+  "icon": "👑",
+  "color": "#DAA520",
+  "description": "Naturally takes on a leadership role in projects, motivates team members, and shows great promise for future management positions.",
+  "description_ar": "يتولى الدور القيادي في المشاريع بشكل طبيعي، ويحفز أعضاء الفريق، ويُظهر استعداداً لمناصب إدارية مستقبلية.",
+  "sort_order": 8
+ },
+ {
+  "point_type": "Strength",
+  "label": "Strong Analytical Skills",
+  "label_ar": "مهارات تحليلية قوية",
+  "icon": "📈",
+  "color": "#008B8B",
+  "description": "Skilled at interpreting data, recognizing patterns, and drawing logical conclusions to inform strategic decisions.",
+  "description_ar": "بارع في تفسير البيانات وملاحظة الأنماط واستخلاص نتائج منطقية تدعم القرارات الاستراتيجية.",
+  "sort_order": 9
+ },
+ {
+  "point_type": "Strength",
+  "label": "Creativity and Innovation",
+  "label_ar": "الإبداع والابتكار",
+  "icon": "🎨",
+  "color": "#FF8C00",
+  "description": "Approaches challenges with a fresh perspective, generating new ideas and finding creative solutions to long-standing problems.",
+  "description_ar": "يتعامل مع التحديات بمنظور جديد، ويطرح أفكاراً جديدة وحلولاً إبداعية للمشكلات القائمة.",
+  "sort_order": 10
+ },
+ {
+  "point_type": "Improvement",
+  "label": "Needs to Improve Time Management",
+  "label_ar": "تحسين إدارة الوقت",
+  "icon": "⏰",
+  "color": "#F44336",
+  "description": "Struggles with prioritizing tasks and meeting deadlines, which can occasionally impact project timelines and overall productivity.",
+  "description_ar": "يواجه صعوبة في ترتيب أولويات المهام والالتزام بالمواعيد، مما قد يؤثر على الجداول الزمنية والإنتاجية.",
+  "sort_order": 11
+ },
+ {
+  "point_type": "Improvement",
+  "label": "Can Be Resistant to Feedback",
+  "label_ar": "مقاومة الملاحظات",
+  "icon": "👂",
+  "color": "#E91E63",
+  "description": "Sometimes finds it challenging to accept constructive criticism and incorporate feedback into their work to make necessary changes.",
+  "description_ar": "يجد أحياناً صعوبة في تقبل النقد البنّاء وتطبيق الملاحظات لإجراء التغييرات اللازمة.",
+  "sort_order": 12
+ },
+ {
+  "point_type": "Improvement",
+  "label": "Public Speaking Confidence",
+  "label_ar": "الثقة في التحدث أمام الجمهور",
+  "icon": "🎤",
+  "color": "#607D8B",
+  "description": "Lacks confidence when presenting to larger groups or stakeholders. This can hinder their ability to effectively share ideas and project progress.",
+  "description_ar": "تنقصه الثقة عند العرض أمام مجموعات كبيرة أو أصحاب المصلحة، مما يحد من قدرته على مشاركة الأفكار وتقدم العمل.",
+  "sort_order": 13
+ },
+ {
+  "point_type": "Improvement",
+  "label": "Difficulty Delegating",
+  "label_ar": "صعوبة التفويض",
+  "icon": "✋",
+  "color": "#009688",
+  "description": "Tends to take on too many tasks and struggles to delegate effectively, which can lead to burnout and overwhelm.",
+  "description_ar": "يميل إلى تحمل مهام كثيرة ويجد صعوبة في التفويض، مما قد يؤدي إلى الإرهاق.",
+  "sort_order": 14
+ },
+ {
+  "point_type": "Improvement",
+  "label": "Needs to Sharpen Technical Skills",
+  "label_ar": "تطوير المهارات التقنية",
+  "icon": "💻",
+  "color": "#3F51B5",
+  "description": "Has a strong foundational understanding but needs to dedicate more time to learning and applying the latest technical skills and tools relevant to their role.",
+  "description_ar": "لديه أساس جيد لكنه بحاجة لتخصيص وقت أكبر لتعلم وتطبيق أحدث المهارات والأدوات التقنية المتعلقة بدوره.",
+  "sort_order": 15
+ },
+ {
+  "point_type": "Improvement",
+  "label": "Lack of Attention to Detail",
+  "label_ar": "ضعف الانتباه للتفاصيل",
+  "icon": "🔍",
+  "color": "#795548",
+  "description": "Overlooks minor errors or inconsistencies in their work, which can sometimes lead to rework or quality control issues.",
+  "description_ar": "يغفل عن أخطاء أو تناقضات بسيطة في عمله، مما قد يؤدي إلى إعادة العمل أو مشكلات في الجودة.",
+  "sort_order": 16
+ },
+ {
+  "point_type": "Improvement",
+  "label": "Struggles with Conflict Resolution",
+  "label_ar": "صعوبة حل النزاعات",
+  "icon": "⚔️",
+  "color": "#8B0000",
+  "description": "Avoids direct confrontation and may struggle to mediate disagreements or address interpersonal issues within the team.",
+  "description_ar": "يتجنب المواجهة المباشرة وقد يجد صعوبة في التوسط في الخلافات أو معالجة المشكلات بين أعضاء الفريق.",
+  "sort_order": 17
+ },
+ {
+  "point_type": "Improvement",
+  "label": "Inconsistent Follow-Through",
+  "label_ar": "ضعف المتابعة حتى الإنجاز",
+  "icon": "📝",
+  "color": "#FFD700",
+  "description": "Starts projects with enthusiasm but may not consistently see them through to completion without regular check-ins and reminders.",
+  "description_ar": "يبدأ المشاريع بحماس لكنه قد لا يتابعها حتى الإنجاز دون متابعة وتذكير منتظم.",
+  "sort_order": 18
+ },
+ {
+  "point_type": "Improvement",
+  "label": "Limited Strategic Thinking",
+  "label_ar": "محدودية التفكير الاستراتيجي",
+  "icon": "🎯",
+  "color": "#4B0082",
+  "description": "Focuses on day-to-day tasks without considering the broader business goals or long-term implications of their actions.",
+  "description_ar": "يركز على المهام اليومية دون مراعاة أهداف العمل الأشمل أو الآثار بعيدة المدى لتصرفاته.",
+  "sort_order": 19
+ },
+ {
+  "point_type": "Improvement",
+  "label": "Not Fully Engaged in Team Meetings",
+  "label_ar": "ضعف المشاركة في اجتماعات الفريق",
+  "icon": "😴",
+  "color": "#A9A9A9",
+  "description": "Participates minimally in team discussions, and their lack of input can sometimes hinder group brainstorming and decision-making processes.",
+  "description_ar": "يشارك بشكل محدود في نقاشات الفريق، وقد يعيق ذلك العصف الذهني الجماعي واتخاذ القرارات.",
+  "sort_order": 20
+ }
+]

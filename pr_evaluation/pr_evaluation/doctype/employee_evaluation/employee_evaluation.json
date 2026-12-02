@@ -1,0 +1,447 @@
+{
+ "actions": [],
+ "creation": "2026-12-02 21:00:00.000000",
+ "modified": "2026-12-02 21:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "module": "PR Evaluation",
+ "name": "Employee Evaluation",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "designation",
+  "department",
+  "job_title",
+  "evaluation_department",
+  "column_break_1",
+  "evaluator",
+  "evaluator_name",
+  "evaluator_user",
+  "evaluation_cycle",
+  "column_break_2",
+  "from_date",
+  "to_date",
+  "evaluation_basis",
+  "template",
+  "behavioral_template",
+  "section_rating_ui",
+  "rating_html",
+  "section_role",
+  "role_criteria",
+  "section_projects",
+  "project_tasks",
+  "section_behavioral",
+  "behavioral_criteria",
+  "section_score",
+  "overall_score",
+  "overall_percentage",
+  "performance_level",
+  "column_break_s",
+  "role_score",
+  "behavioral_score",
+  "role_weight",
+  "behavioral_weight",
+  "column_break_s2",
+  "rated_count",
+  "na_count",
+  "pending_count",
+  "section_summary",
+  "strength_points",
+  "strengths",
+  "column_break_sum",
+  "improvement_points",
+  "development_areas",
+  "section_notes",
+  "manager_comments",
+  "section_action",
+  "action_plan",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee",
+   "ignore_user_permissions": 1,
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name",
+   "fetch_from": "employee.employee_name",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "label": "Designation",
+   "options": "Designation",
+   "ignore_user_permissions": 1,
+   "fetch_from": "employee.designation",
+   "read_only": 1
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department",
+   "ignore_user_permissions": 1,
+   "fetch_from": "employee.department",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "job_title",
+   "fieldtype": "Data",
+   "label": "Job Title",
+   "read_only": 1
+  },
+  {
+   "fieldname": "evaluation_department",
+   "fieldtype": "Link",
+   "label": "Evaluation Department",
+   "options": "Evaluation Department",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "evaluator",
+   "fieldtype": "Link",
+   "label": "Evaluator (Manager)",
+   "options": "Employee",
+   "ignore_user_permissions": 1,
+   "reqd": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "evaluator_name",
+   "fieldtype": "Data",
+   "label": "Evaluator Name",
+   "fetch_from": "evaluator.employee_name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "evaluator_user",
+   "fieldtype": "Link",
+   "label": "Evaluator User",
+   "options": "User",
+   "fetch_from": "evaluator.user_id",
+   "read_only": 1,
+   "hidden": 1
+  },
+  {
+   "fieldname": "evaluation_cycle",
+   "fieldtype": "Link",
+   "label": "Evaluation Cycle",
+   "options": "Evaluation Cycle",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "evaluation_basis",
+   "fieldtype": "Select",
+   "label": "Evaluate By",
+   "options": "Role\nProjects",
+   "default": "Role",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "template",
+   "fieldtype": "Link",
+   "label": "Role Template",
+   "options": "Evaluation Template",
+   "mandatory_depends_on": "eval:doc.evaluation_basis!='Projects'"
+  },
+  {
+   "fieldname": "behavioral_template",
+   "fieldtype": "Link",
+   "label": "Behavioral Template",
+   "options": "Evaluation Template"
+  },
+  {
+   "fieldname": "section_rating_ui",
+   "fieldtype": "Section Break",
+   "label": "Rating"
+  },
+  {
+   "fieldname": "rating_html",
+   "fieldtype": "HTML",
+   "label": "Rating Board"
+  },
+  {
+   "fieldname": "section_role",
+   "fieldtype": "Section Break",
+   "label": "Role Criteria",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "role_criteria",
+   "fieldtype": "Table",
+   "label": "Role Criteria",
+   "options": "Employee Evaluation Rating"
+  },
+  {
+   "fieldname": "section_projects",
+   "fieldtype": "Section Break",
+   "label": "Projects",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "project_tasks",
+   "fieldtype": "Table",
+   "label": "Project Tasks",
+   "options": "Evaluation Project Task"
+  },
+  {
+   "fieldname": "section_behavioral",
+   "fieldtype": "Section Break",
+   "label": "Behavioral Criteria",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "behavioral_criteria",
+   "fieldtype": "Table",
+   "label": "Behavioral Criteria",
+   "options": "Employee Evaluation Rating"
+  },
+  {
+   "fieldname": "section_score",
+   "fieldtype": "Section Break",
+   "label": "Result"
+  },
+  {
+   "fieldname": "overall_score",
+   "fieldtype": "Float",
+   "label": "Overall Score (out of 5)",
+   "read_only": 1,
+   "precision": "2",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "overall_percentage",
+   "fieldtype": "Percent",
+   "label": "Overall %",
+   "read_only": 1,
+   "precision": "1"
+  },
+  {
+   "fieldname": "performance_level",
+   "fieldtype": "Data",
+   "label": "Performance Level",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "column_break_s",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "role_score",
+   "fieldtype": "Float",
+   "label": "Job Score (Role / Projects)",
+   "read_only": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "behavioral_score",
+   "fieldtype": "Float",
+   "label": "Behavioral Score",
+   "read_only": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "role_weight",
+   "fieldtype": "Percent",
+   "label": "Role Weight",
+   "read_only": 1
+  },
+  {
+   "fieldname": "behavioral_weight",
+   "fieldtype": "Percent",
+   "label": "Behavioral Weight",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_s2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rated_count",
+   "fieldtype": "Int",
+   "label": "Rated",
+   "read_only": 1
+  },
+  {
+   "fieldname": "na_count",
+   "fieldtype": "Int",
+   "label": "N/A",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pending_count",
+   "fieldtype": "Int",
+   "label": "Not Rated Yet",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_summary",
+   "fieldtype": "Section Break",
+   "label": "Summary"
+  },
+  {
+   "fieldname": "strength_points",
+   "fieldtype": "Table MultiSelect",
+   "label": "Strength Points",
+   "options": "Employee Evaluation Point"
+  },
+  {
+   "fieldname": "strengths",
+   "fieldtype": "Small Text",
+   "label": "Strengths"
+  },
+  {
+   "fieldname": "column_break_sum",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "improvement_points",
+   "fieldtype": "Table MultiSelect",
+   "label": "Improvement Points",
+   "options": "Employee Evaluation Point"
+  },
+  {
+   "fieldname": "development_areas",
+   "fieldtype": "Small Text",
+   "label": "Areas for Improvement"
+  },
+  {
+   "fieldname": "section_notes",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "manager_comments",
+   "fieldtype": "Text Editor",
+   "label": "Manager's Notes (Development Plan)"
+  },
+  {
+   "fieldname": "section_action",
+   "fieldtype": "Section Break",
+   "label": "Action Plan"
+  },
+  {
+   "fieldname": "action_plan",
+   "fieldtype": "Table",
+   "label": "Action Plan",
+   "options": "Evaluation Action Item"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "options": "Employee Evaluation",
+   "read_only": 1,
+   "no_copy": 1,
+   "print_hide": 1
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "role": "HR Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "role": "Evaluation Admin",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "role": "Employee",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "links": [],
+ "autoname": "EVAL-.YYYY.-.#####",
+ "naming_rule": "Expression (old style)",
+ "is_submittable": 1,
+ "default_print_format": "Employee Evaluation Report",
+ "title_field": "employee_name",
+ "show_title_field_in_link": 1,
+ "track_changes": 1,
+ "search_fields": "employee_name,evaluation_cycle"
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="{{ lang }}">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#4f3ff0" />
+    <link rel="icon" href="/assets/pr_evaluation/images/logo.svg" />
+    <title>Evaluations</title>
+    <script>
+      try {
+        var t = JSON.parse(localStorage.getItem('eval:theme') || 'null')
+        if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches))
+          document.documentElement.classList.add('dark')
+        var l = JSON.parse(localStorage.getItem('eval:lang') || 'null') || '{{ lang }}'
+        if (l.indexOf('{') === 0) l = 'ar'
+        l = l.slice(0, 2) === 'ar' ? 'ar' : 'en'
+        document.documentElement.lang = l
+        document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr'
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/assets/pr_evaluation/frontend/assets/index-CVshtvP2.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/pr_evaluation/frontend/assets/index-BrSFd2_I.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      window.csrf_token = '{{ csrf_token }}'
+    </script>
+  </body>
+</html>

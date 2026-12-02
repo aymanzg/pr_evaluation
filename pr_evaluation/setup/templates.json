@@ -1,0 +1,2157 @@
+[
+ {
+  "template_name": "Business Director",
+  "template_type": "Role",
+  "focus": "Overall PR leadership, client portfolio performance, business growth and profitability, crisis leadership, team development, stakeholder relationships, and the agency’s long-term positioning in the Saudi market.",
+  "criteria": [
+   {
+    "criterion": "Overall PR Leadership",
+    "description": "Gives clear direction across all clients and holds strategy, quality and delivery to one agency standard. Look for consistent client outcomes, clear priorities and decisions teams can act on without repeated escalation.",
+    "weight": 1
+   },
+   {
+    "criterion": "Strategic Direction & Plan Quality",
+    "description": "Plans are insight-led, tied to client business goals and relevant to the Saudi context (Vision 2030 themes, audience behavior, national and religious seasons). Look for measurable objectives, realistic roadmaps and plans approved by clients first time.",
+    "weight": 1
+   },
+   {
+    "criterion": "Business Growth & Revenue Contribution",
+    "description": "Contribution to new clients, retainer renewals, upselling and revenue targets. Look for pipeline built, growth versus target, and growth that does not weaken delivery.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Portfolio Oversight",
+    "description": "Monitors the health, performance and risk of every account. Look for regular portfolio reviews, early detection of at-risk accounts and timely corrective action.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality Control of Deliverables",
+    "description": "Makes sure content, press material, reports and Arabic/English copy meet agency standards before reaching clients. Look for low rework, few client-reported errors and a consistently applied review process.",
+    "weight": 1
+   },
+   {
+    "criterion": "Leadership & Development of PR Teams",
+    "description": "Builds, motivates and develops the PR teams. Look for clear goals, regular coaching, healthy accountability, retention of talent and visible progression of team members.",
+    "weight": 1
+   },
+   {
+    "criterion": "Pitching Leadership & Win Rate",
+    "description": "Leads pitches and proposals and converts opportunities. Look for win rate, strength of the strategic story, team preparation and lessons applied after lost pitches.",
+    "weight": 1
+   },
+   {
+    "criterion": "Crisis Communication Leadership",
+    "description": "Makes calm, timely and well-judged decisions in crises and sensitive situations. Look for speed of response, clear messaging, protection of client and agency reputation and a post-crisis review.",
+    "weight": 1
+   },
+   {
+    "criterion": "Company Image & Reputation Management",
+    "description": "Protects and strengthens the agency’s own brand. Look for consistent positioning, thought leadership, market visibility, and professional conduct in public and online.",
+    "weight": 1
+   },
+   {
+    "criterion": "Relationships with Key Stakeholders",
+    "description": "Quality of relationships with key clients, media, regulators and government entities, partners and suppliers. Look for trust, access and relationships that open opportunities or help in difficult situations.",
+    "weight": 1
+   },
+   {
+    "criterion": "Financial Oversight & Profitability Awareness",
+    "description": "Understands margins, utilization, costs and collections by account. Look for profitability reviews, budget control, scope-creep management and sound commercial decisions.",
+    "weight": 1
+   },
+   {
+    "criterion": "Collaboration with Top Management & HR",
+    "description": "Works constructively with leadership and HR on headcount, hiring, appraisals and employee matters. Look for timely input, follow-through on people processes and alignment on decisions.",
+    "weight": 1
+   },
+   {
+    "criterion": "Industry Knowledge & Trend Awareness",
+    "description": "Awareness of PR and marketing trends, competitors and the Saudi media and regulatory landscape. Look for trends applied to client strategy and knowledge shared with the team.",
+    "weight": 1
+   },
+   {
+    "criterion": "Representation at Industry Events",
+    "description": "Represents the agency professionally at conferences, panels and networking. Look for visibility, quality of representation and leads or relationships generated.",
+    "weight": 1
+   },
+   {
+    "criterion": "Contribution to Long-term Positioning",
+    "description": "Shapes where the agency should be in three to five years: services, differentiation, talent and market share. Look for a clear direction and concrete initiatives moving towards it.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Senior PR Accounts Director",
+  "template_type": "Role",
+  "focus": "Strategic oversight of multiple PR accounts, leadership of account directors and senior managers, client relationships, profitability, retention and a consistent client experience.",
+  "criteria": [
+   {
+    "criterion": "Strategic Oversight of Multiple Accounts",
+    "description": "Keeps a clear view of strategy, performance and risk across all assigned accounts. Look for accounts moving towards agreed goals and issues spotted before clients raise them.",
+    "weight": 1
+   },
+   {
+    "criterion": "Leadership of Account Directors & Senior Managers",
+    "description": "Sets expectations, reviews work and holds senior team members accountable. Look for clear direction, delegation that works and managers who can operate with limited supervision.",
+    "weight": 1
+   },
+   {
+    "criterion": "Translating Business Objectives into PR Strategy",
+    "description": "Converts client business goals into practical PR strategies with clear messages, audiences and KPIs. Look for strategies the client recognizes as answering their real objectives.",
+    "weight": 1
+   },
+   {
+    "criterion": "High-Level Client Relationship Management",
+    "description": "Builds trust with client senior leadership and acts as a trusted adviser. Look for senior-level access, candid advice and clients who involve the agency in important decisions.",
+    "weight": 1
+   },
+   {
+    "criterion": "Business Development Contribution",
+    "description": "Identifies upsell, cross-sell and new-business opportunities within and beyond existing clients. Look for opportunities raised, proposals supported and revenue influenced.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality Assurance of Campaigns & Deliverables",
+    "description": "Ensures campaigns and outputs are accurate, on-brief and polished before client delivery. Look for low rework, few client corrections and consistent review standards across accounts.",
+    "weight": 1
+   },
+   {
+    "criterion": "Strategic Input into Pitching & Proposals",
+    "description": "Shapes the strategy, insight and positioning of pitches and proposals. Look for the quality of ideas contributed, the clarity of the proposal narrative and impact on win rate.",
+    "weight": 1
+   },
+   {
+    "criterion": "Budget Oversight Across Accounts",
+    "description": "Monitors budgets, fees and third-party costs for all accounts. Look for no unplanned overspend, early warnings on scope changes and accurate forecasts.",
+    "weight": 1
+   },
+   {
+    "criterion": "Risk Management & Escalation Handling",
+    "description": "Identifies risks early and escalates appropriately. Look for sound judgment on what to escalate and when, calm handling of client or media issues and documented resolution.",
+    "weight": 1
+   },
+   {
+    "criterion": "Alignment with Company Vision",
+    "description": "Account strategies and behavior reflect agency positioning, standards and values. Look for consistency of approach across accounts and support for leadership direction.",
+    "weight": 1
+   },
+   {
+    "criterion": "Mentoring & Developing Senior Team Members",
+    "description": "Coaches senior staff and builds their capability. Look for regular feedback, development plans in place and team members who grow in responsibility.",
+    "weight": 1
+   },
+   {
+    "criterion": "Cross-department Coordination & Leadership",
+    "description": "Aligns media, influencer, events, creative and finance teams around account needs. Look for smooth hand-offs, resolved conflicts and joined-up delivery.",
+    "weight": 1
+   },
+   {
+    "criterion": "Account Profitability & Performance Monitoring",
+    "description": "Tracks margin, workload and results by account. Look for accounts that are profitable, resourced realistically and corrected early when they are not.",
+    "weight": 1
+   },
+   {
+    "criterion": "Consistency of Client Experience",
+    "description": "Clients experience the same level of service, responsiveness and quality across the team. Look for uniform reporting, communication standards and few service complaints.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Satisfaction & Retention",
+    "description": "Overall contribution to happy clients who renew and expand. Look for satisfaction feedback, retention rate and the way concerns are turned into improvements.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "PR Accounts Director",
+  "template_type": "Role",
+  "focus": "Leadership of PR accounts, quality and consistency of outputs, client trust, business growth, team supervision, budget awareness and timely delivery.",
+  "criteria": [
+   {
+    "criterion": "Strategic Leadership & Oversight of PR Accounts",
+    "description": "Provides direction for assigned accounts and ensures activity supports client goals. Look for clear account plans, priorities and teams that understand what success looks like.",
+    "weight": 1
+   },
+   {
+    "criterion": "Overall Account Performance & Outcomes",
+    "description": "Results achieved against agreed objectives. Look for measurable results such as coverage, reach, reputation indicators and client goals met, not activity alone.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Relationship Management & Trust-building",
+    "description": "Builds credibility with client decision-makers. Look for honest advice, responsiveness, expectations managed well and clients who consult the agency proactively.",
+    "weight": 1
+   },
+   {
+    "criterion": "Business Growth & Upselling",
+    "description": "Spots and converts opportunities to expand scope or services. Look for ideas proposed, upsell revenue won and timing that respects client priorities.",
+    "weight": 1
+   },
+   {
+    "criterion": "Strategic Planning & Campaign Direction",
+    "description": "Plans campaigns that fit objectives, audience and timing in the Saudi market. Look for sound rationale, realistic timelines and campaigns that adjust when data shows a need.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality of Deliverables (Final Outputs)",
+    "description": "Accuracy, clarity, tone and polish of final outputs in Arabic and English. Look for error-free work, brand alignment and low rework after client review.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quantity of Deliverables & Output Consistency",
+    "description": "Volume of work delivered against what was planned and contracted, measured against scope and workload. Look for steady output across months and no quality loss at peak periods.",
+    "weight": 1
+   },
+   {
+    "criterion": "Pitching & Proposal Leadership",
+    "description": "Leads preparation and presentation of pitches and proposals. Look for a strong narrative, well-prepared team, realistic costing and win rate.",
+    "weight": 1
+   },
+   {
+    "criterion": "Team Supervision & Performance Guidance",
+    "description": "Directs the team, gives timely feedback and manages performance. Look for clear task allocation, regular check-ins and team members who improve over time.",
+    "weight": 1
+   },
+   {
+    "criterion": "Budget Oversight & Commercial Awareness",
+    "description": "Manages account budgets and understands account profitability. Look for accurate tracking, early notice of overruns and scope changes handled commercially.",
+    "weight": 1
+   },
+   {
+    "criterion": "Execution Quality Across Multiple Projects",
+    "description": "Delivers several projects at once without losing standards. Look for consistent quality, correct prioritization and projects that finish on plan.",
+    "weight": 1
+   },
+   {
+    "criterion": "Problem-solving & Crisis Management",
+    "description": "Handles problems and sensitive issues calmly and practically. Look for a quick assessment, clear client communication, and solutions rather than escalating every issue.",
+    "weight": 1
+   },
+   {
+    "criterion": "Cross-department Collaboration",
+    "description": "Works effectively with media, influencer, events, creative and finance teams. Look for early involvement of other teams, clear briefs and minimal friction.",
+    "weight": 1
+   },
+   {
+    "criterion": "Adherence to Timelines & Commitments",
+    "description": "Delivers what was promised, when promised. Look for deadlines met, realistic commitments made to clients and early warning when something will slip.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Satisfaction & Retention",
+    "description": "Clients’ overall satisfaction and willingness to continue. Look for feedback scores, renewals and how complaints are handled and resolved.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "PR Account Manager",
+  "template_type": "Role",
+  "focus": "Day-to-day account management, client communication, campaign coordination, accurate reporting, deadline management, and team coordination.",
+  "criteria": [
+   {
+    "criterion": "Day-to-day Account Management",
+    "description": "Runs the account smoothly day to day. Look for organized workflows, clear task tracking, no dropped requests, and a client who feels well looked after.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Communication & Responsiveness",
+    "description": "Clear, professional and timely communication with clients. Look for response times, well-written emails and meeting follow-ups, and clients who are never left chasing.",
+    "weight": 1
+   },
+   {
+    "criterion": "Campaign Planning & Coordination",
+    "description": "Turns approved strategy into workable plans and coordinates the people involved. Look for realistic timelines, clear responsibilities and plans that anticipate Saudi seasons and approvals.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality of Deliverables",
+    "description": "Accuracy, language quality and brand alignment of outputs handled. Look for few errors, correct Arabic and English, and low number of revisions requested.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quantity of Deliverables",
+    "description": "Volume completed against plan and scope, considered alongside complexity. Look for steady output and no backlog building up.",
+    "weight": 1
+   },
+   {
+    "criterion": "Pitching & Proposal Development",
+    "description": "Contribution to pitches and proposals. Look for research done, sections written well, accurate costing input and meeting internal deadlines.",
+    "weight": 1
+   },
+   {
+    "criterion": "Execution of Approved Strategies",
+    "description": "Carries out approved plans faithfully and effectively. Look for activity matching the plan, messages kept on strategy and timely flagging when adjustments are needed.",
+    "weight": 1
+   },
+   {
+    "criterion": "Team Coordination & Task Delegation",
+    "description": "Briefs executives clearly and delegates appropriately. Look for clear instructions, follow-up on tasks and team members who know what is expected.",
+    "weight": 1
+   },
+   {
+    "criterion": "Deadline & Priority Management",
+    "description": "Manages competing deadlines and urgent requests. Look for on-time delivery, sensible prioritization and early notice when timing is at risk.",
+    "weight": 1
+   },
+   {
+    "criterion": "Issue Resolution & Escalation Handling",
+    "description": "Resolves day-to-day issues and escalates the right ones at the right time. Look for ownership, practical solutions and no surprises for the manager or client.",
+    "weight": 1
+   },
+   {
+    "criterion": "Reporting Accuracy & Clarity",
+    "description": "Produces correct, timely and useful reports. Look for accurate figures, insights beyond numbers and reports the client can use without clarification.",
+    "weight": 1
+   },
+   {
+    "criterion": "Budget Tracking & Cost Awareness",
+    "description": "Tracks spend and commitments on the account. Look for accurate records, awareness of limits and early warning on overruns.",
+    "weight": 1
+   },
+   {
+    "criterion": "Collaboration with Media, Influencers & Events Teams",
+    "description": "Works well with specialist teams. Look for clear briefs, timely input, shared updates and good working relationships.",
+    "weight": 1
+   },
+   {
+    "criterion": "Compliance with Internal Processes",
+    "description": "Follows agency procedures such as approvals, timesheets, filing and documentation. Look for consistent use of templates and systems without reminders.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Satisfaction",
+    "description": "Clients’ satisfaction with the manager’s service. Look for feedback, repeat requests, retention and the way concerns are turned around.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Senior PR Account Executive",
+  "template_type": "Role",
+  "focus": "Independent ownership of day-to-day account work, quality of execution, client contact, support to the account manager, and guidance of junior account executives.",
+  "criteria": [
+   {
+    "criterion": "Independent Account Ownership",
+    "description": "Runs assigned accounts or workstreams with limited supervision. Look for tasks and follow-ups managed proactively without reminders, issues anticipated early, and routine decisions handled independently without requiring the manager’s involvement.",
+    "weight": 1
+   },
+   {
+    "criterion": "Task Execution Accuracy & Reliability",
+    "description": "Delivers accurate work consistently, including on complex tasks. Look for minimal errors, precise adherence to instructions, and work that the manager can rely on without the need for full re-checking.",
+    "weight": 1
+   },
+   {
+    "criterion": "Campaign Planning & Implementation Support",
+    "description": "Contributes meaningfully to planning and carries out campaign activity. Look for realistic timelines, complete trackers, input on ideas and smooth execution during campaign periods.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality of Deliverables",
+    "description": "Accuracy, clarity and polish of outputs in Arabic and English. Look for brand-aligned tone, minimal revisions and work that goes to clients with little correction.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quantity of Completed Tasks & Outputs",
+    "description": "Volume delivered against expectations for a senior role, considered with complexity and workload. Look for steady output without backlog or quality loss.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Communication & Day-to-day Contact",
+    "description": "Handles routine client communication professionally. Look for prompt replies, clear emails and meeting notes, expectations managed and clients comfortable dealing with the executive directly.",
+    "weight": 1
+   },
+   {
+    "criterion": "Research, Content & Insight Support",
+    "description": "Produces strong research and draft content. Looks for reliable sources, useful insights beyond summaries, drafts that need limited rewriting, and relevance to the Saudi market.",
+    "weight": 1
+   },
+   {
+    "criterion": "Pitching & Proposal Contribution",
+    "description": "Contributes meaningfully to pitches and proposals. Look for strong research and sections delivered, creative input and meeting internal deadlines.",
+    "weight": 1
+   },
+   {
+    "criterion": "Reporting & Documentation Quality",
+    "description": "Prepares accurate, timely reports and keeps records up to date. Look for correct figures, clear insights, shared meeting notes and well-organized files.",
+    "weight": 1
+   },
+   {
+    "criterion": "Time Management & Prioritization",
+    "description": "Manages several tasks and deadlines at once. Look for on-time delivery, sensible prioritization under pressure, and early warning when timing is at risk.",
+    "weight": 1
+   },
+   {
+    "criterion": "Attention to Detail",
+    "description": "Prevents errors before they reach the client. Look for correct names, dates, figures and links, and proofread materials in both languages.",
+    "weight": 1
+   },
+   {
+    "criterion": "Coordination with Internal Teams",
+    "description": "Works smoothly with media, influencer, events, creative and finance teams. Look for clear briefs, timely follow-up and minimal friction.",
+    "weight": 1
+   },
+   {
+    "criterion": "Following Brand & Client Guidelines",
+    "description": "Applies brand rules, approved messaging and client processes. Look for approvals obtained before release and no off-brand or unapproved content.",
+    "weight": 1
+   },
+   {
+    "criterion": "Guidance & Support of Junior Team Members",
+    "description": "Helps executives and juniors perform. Look for sharing know-how, reviewing junior work, patient feedback and juniors who improve with this support.",
+    "weight": 1
+   },
+   {
+    "criterion": "Readiness for Growth & Contribution to Account Success",
+    "description": "Shows development toward the account manager level. Look for initiative, ownership of outcomes, growing client confidence and contribution to client satisfaction.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "PR Account Executive",
+  "template_type": "Role",
+  "focus": "Accurate task execution, campaign support, research and content support, attention to detail, responsiveness and learning agility.",
+  "criteria": [
+   {
+    "criterion": "Task Execution Accuracy & Reliability",
+    "description": "Completes assigned tasks correctly and consistently. Look for few errors, tasks done as instructed and work that can be relied on without checking every detail.",
+    "weight": 1
+   },
+   {
+    "criterion": "Support in Campaign Planning & Implementation",
+    "description": "Helps plan and carry out campaigns. Look for useful input, accurate trackers and timelines, and active help during campaign execution.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality of Assigned Deliverables",
+    "description": "Accuracy, clarity and polish of the work produced. Look for correct spelling in Arabic and English, brand-aligned tone and fewer corrections over time.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quantity of Completed Tasks & Outputs",
+    "description": "Delivery volume aligned with role expectations and workload. Look for steady productivity and no recurring backlog.",
+    "weight": 1
+   },
+   {
+    "criterion": "Research & Content Support",
+    "description": "Finds relevant information and helps prepare content. Look for reliable sources, useful summaries, media and competitor research and drafts that need limited rewriting.",
+    "weight": 1
+   },
+   {
+    "criterion": "Participation in Pitching Preparation",
+    "description": "Contributes to pitches. Look for research, slides or sections delivered on time and ideas offered.",
+    "weight": 1
+   },
+   {
+    "criterion": "Responsiveness to Account Manager Instructions",
+    "description": "Acts quickly and correctly on instructions. Look for prompt replies, questions asked early when unclear and instructions followed without repeated reminders.",
+    "weight": 1
+   },
+   {
+    "criterion": "Time Management & Task Prioritization",
+    "description": "Organizes own work and meets deadlines. Look for on-time delivery, sensible ordering of tasks and early warning of delays.",
+    "weight": 1
+   },
+   {
+    "criterion": "Attention to Detail",
+    "description": "Notices and prevents errors. Look for correct names, dates, figures, links and formatting, and work that is proofread before submission.",
+    "weight": 1
+   },
+   {
+    "criterion": "Coordination with Internal Teams",
+    "description": "Works smoothly with media, influencer, events and creative colleagues. Look for clear requests, timely follow-up and good working relationships.",
+    "weight": 1
+   },
+   {
+    "criterion": "Reporting & Documentation Quality",
+    "description": "Keeps accurate records, trackers and reports. Look for up-to-date files, correct figures, meeting notes shared, and well-organized folders.",
+    "weight": 1
+   },
+   {
+    "criterion": "Professional Communication",
+    "description": "Communicates respectfully and clearly with clients, media and colleagues. Look for correct tone, well-written emails and appropriate language in Arabic and English.",
+    "weight": 1
+   },
+   {
+    "criterion": "Following Brand & Client Guidelines",
+    "description": "Applies brand rules, approved messaging and client instructions. Look for no off-brand content and approvals obtained before sharing material.",
+    "weight": 1
+   },
+   {
+    "criterion": "Learning Agility & Skill Development",
+    "description": "Learns quickly and improves. Look for feedback applied, new skills gained and increasing independence.",
+    "weight": 1
+   },
+   {
+    "criterion": "Contribution to Overall Account Success",
+    "description": "Overall impact on the account. Look for a reliable team member whose work helps the account run well and clients stay satisfied.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Media Relations Manager",
+  "template_type": "Role",
+  "focus": "Media strategy, relationships and coverage quality, press material, crisis handling, accurate reporting, and coordination with account teams in the Saudi media landscape.",
+  "criteria": [
+   {
+    "criterion": "Media Strategy Development & Planning",
+    "description": "Builds media plans linked to client objectives, key messages and audiences. Look for clear target outlets, timing aligned to news and Saudi seasons, and realistic coverage goals.",
+    "weight": 1
+   },
+   {
+    "criterion": "Strength & Relevance of Media Relationships",
+    "description": "Trusted relationships with relevant journalists, editors and outlets in Saudi and the region. Look for open access, journalists responding or coming back for stories, and relationships across print, broadcast and digital.",
+    "weight": 1
+   },
+   {
+    "criterion": "Media Coverage Quality & Alignment",
+    "description": "Coverage is in the right outlets, with the right tone and key messages. Look for message pick-up, tier-one outlets for the audience, accurate representation and no off-message coverage.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quantity of Media Placements",
+    "description": "Number of placements against agreed targets, considered together with quality. Look for consistent delivery without sacrificing relevance.",
+    "weight": 1
+   },
+   {
+    "criterion": "Media List Accuracy & Maintenance",
+    "description": "Media lists are current, segmented and verified. Look for correct contacts, updated beats and outlet details, and no wasted or mistargeted outreach.",
+    "weight": 1
+   },
+   {
+    "criterion": "Effectiveness of Outreach & Follow-ups",
+    "description": "Pitches are targeted, well-timed and followed up professionally. Look for response rates, story angles that interest journalists and persistence without pressure.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality of Press Materials",
+    "description": "Press releases, media kits, statements and Q&As are clear, newsworthy and accurate in Arabic and English. Look for minimal edits, correct facts and materials that journalists can use as is.",
+    "weight": 1
+   },
+   {
+    "criterion": "Coordination with PR Account Teams",
+    "description": "Works with account teams on briefs, approvals and timelines. Look for early alignment, clear communication and teams who rely on the media plan.",
+    "weight": 1
+   },
+   {
+    "criterion": "Crisis & Sensitive Issue Media Handling",
+    "description": "Handles media in sensitive or negative situations. Look for speed, factual accuracy, controlled messaging, correct approvals and outcomes that limit reputational damage.",
+    "weight": 1
+   },
+   {
+    "criterion": "Media Monitoring & Coverage Reporting",
+    "description": "Tracks coverage accurately and reports clearly. Look for timely clippings, correct metrics, sentiment analysis and insights that improve the next plan.",
+    "weight": 1
+   },
+   {
+    "criterion": "Understanding of Client Objectives",
+    "description": "Understands the client’s business, audience and goals. Look for outreach aligned with commercial or reputation goals and strong client trust in media recommendations.",
+    "weight": 1
+   },
+   {
+    "criterion": "Execution of Media Plans",
+    "description": "Delivers planned activity on time. Look for planned activities completed, events and interviews well managed and slippage flagged early.",
+    "weight": 1
+   },
+   {
+    "criterion": "Compliance with Messaging & Approvals",
+    "description": "Uses only approved messages and follows approvals. Look for client sign-off before release, adherence to Saudi media regulations, and no unauthorized statements.",
+    "weight": 1
+   },
+   {
+    "criterion": "Timeliness of Media Responses",
+    "description": "Responds quickly to journalist queries and requests. Look for response times, availability on deadlines and no missed opportunities.",
+    "weight": 1
+   },
+   {
+    "criterion": "Contribution to Client Satisfaction (Indirect)",
+    "description": "Media results help clients feel the value of the agency. Look for client feedback on coverage, positive recognition and trust in the manager’s advice.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Senior Media Relations Specialist",
+  "template_type": "Role",
+  "focus": "Leading media outreach on key accounts, quality of placements and relationships, strong press content, accurate monitoring, crisis support and guidance of junior media team members.",
+  "criteria": [
+   {
+    "criterion": "Leadership of Media Outreach on Key Accounts",
+    "description": "Leads outreach for assigned accounts with minimal supervision. Look for proactive planning, timely execution, and consistent follow-through without requiring managerial follow-up.",
+    "weight": 1
+   },
+   {
+    "criterion": "Media Targeting Accuracy & Relevance",
+    "description": "Matches each story to the right journalist and outlet. Look for correct beats, relevant lists, few irrelevant pitches and smart choices on timing.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality & Value of Media Placements",
+    "description": "Secures coverage that serves client objectives. Look for the right outlets and tier for the audience, accurate key messages and placements beyond routine coverage.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quantity of Placements, Contacts & Follow-ups",
+    "description": "Volume of activity and placements against plan and workload, together with quality. Look for consistent delivery without sacrificing relevance.",
+    "weight": 1
+   },
+   {
+    "criterion": "Strength of Journalist Relationships",
+    "description": "Trusted relationships with journalists and editors in Saudi and regional media. Look for journalists who respond, return for stories and give the agency early access.",
+    "weight": 1
+   },
+   {
+    "criterion": "Press Content Quality",
+    "description": "Press releases, pitches, statements and Q&As are clear, newsworthy and accurate in Arabic and English. Look for strong angles, correct facts and minimal edits from the manager.",
+    "weight": 1
+   },
+   {
+    "criterion": "Media Opportunity Creation",
+    "description": "Finds and develops story opportunities, not only distributing materials. Look for original angles, newsjacking that fits the client and interviews or features secured.",
+    "weight": 1
+   },
+   {
+    "criterion": "Responsiveness to Journalists",
+    "description": "Replies quickly and helpfully. Look for fast replies, accurate information supplied and reliability on journalist deadlines.",
+    "weight": 1
+   },
+   {
+    "criterion": "Crisis & Sensitive Issue Media Support",
+    "description": "Supports the manager when issues arise. Look for calm handling of media queries, speed, factual accuracy and strict use of approved statements.",
+    "weight": 1
+   },
+   {
+    "criterion": "Media Monitoring, Analysis & Reporting",
+    "description": "Tracks and analyses coverage accurately. Look for complete clippings, correct figures, sentiment and message analysis and recommendations for the next plan.",
+    "weight": 1
+   },
+   {
+    "criterion": "Adherence to Approved Messaging & Regulations",
+    "description": "Uses only approved messages and follows media regulations. Look for client approvals before release and no unauthorized statements.",
+    "weight": 1
+   },
+   {
+    "criterion": "Coordination with Media Manager & Account Teams",
+    "description": "Keeps managers and account teams informed. Look for regular updates, issues flagged early and a clear understanding of client goals.",
+    "weight": 1
+   },
+   {
+    "criterion": "Guidance of Specialists & Coordinators",
+    "description": "Supports and trains junior media colleagues. Look for reviewing their work, sharing contacts and know-how appropriately, and juniors who improve.",
+    "weight": 1
+   },
+   {
+    "criterion": "Deadline Management & Attention to Detail",
+    "description": "Delivers on time and with accuracy. Look for deadlines met, correct names, titles, outlet details and facts, and proofread materials.",
+    "weight": 1
+   },
+   {
+    "criterion": "Professional Communication & Contribution to Campaign Goals",
+    "description": "Communicates professionally with journalists, clients and colleagues, and links media work to campaign objectives. Look for appropriate tone and language, and coverage that supports key messages.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Media Relations Specialist",
+  "template_type": "Role",
+  "focus": "Targeted media outreach, quality of placements and press drafts, responsiveness to journalists, accurate monitoring and reporting, and adherence to approved messaging.",
+  "criteria": [
+   {
+    "criterion": "Media Outreach Execution",
+    "description": "Carries out outreach as planned. Look for pitches sent on time, follow-ups completed, and an organized outreach tracker.",
+    "weight": 1
+   },
+   {
+    "criterion": "Accuracy & Relevance of Media Targeting",
+    "description": "Targets the right journalist and outlet for each story. Look for correct beats, relevant lists and few irrelevant pitches.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quantity of Media Contacts & Follow-ups",
+    "description": "Volume of contacts and follow-ups relative to the plan and workload. Look for consistent activity rather than bursts.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality of Media Placements",
+    "description": "Relevance and value of secured coverage. Look for the right outlets, accurate messages and placements that serve the client’s objectives.",
+    "weight": 1
+   },
+   {
+    "criterion": "Press Content Drafting Quality",
+    "description": "Press releases, pitches and statements are clear and newsworthy. Look for accurate facts, good Arabic and English, a strong angle and few edits from the manager.",
+    "weight": 1
+   },
+   {
+    "criterion": "Responsiveness to Journalists",
+    "description": "Replies promptly and helpfully. Look for fast replies, accurate information supplied and journalists who return.",
+    "weight": 1
+   },
+   {
+    "criterion": "Media Monitoring & Reporting Accuracy",
+    "description": "Tracks coverage correctly and reports it clearly. Look for complete clippings, correct figures and timely reports.",
+    "weight": 1
+   },
+   {
+    "criterion": "Adherence to Approved Messaging",
+    "description": "Uses only approved messages and facts. Look for approvals sought before release and no off-message statements.",
+    "weight": 1
+   },
+   {
+    "criterion": "Coordination with Media Relations Manager",
+    "description": "Keeps the manager informed and follows direction. Look for regular updates, issues flagged early and instructions followed.",
+    "weight": 1
+   },
+   {
+    "criterion": "Deadline Management",
+    "description": "Delivers on time. Look for press materials, reports and follow-ups done by agreed dates and time pressure handled well.",
+    "weight": 1
+   },
+   {
+    "criterion": "Attention to Detail",
+    "description": "Avoids errors in names, titles, outlet details and facts. Look for proofread materials and correct contact details.",
+    "weight": 1
+   },
+   {
+    "criterion": "Documentation & Reporting Consistency",
+    "description": "Maintains records consistently. Look for up-to-date media lists, trackers and files without reminders.",
+    "weight": 1
+   },
+   {
+    "criterion": "Relationship Maintenance with Journalists",
+    "description": "Maintains good relations over time. Look for regular courteous contact, respect of journalists’ needs and relationships that grow.",
+    "weight": 1
+   },
+   {
+    "criterion": "Professional Communication",
+    "description": "Communicates professionally with journalists and internal teams. Look for appropriate tone and language, clear emails and respectful follow-up.",
+    "weight": 1
+   },
+   {
+    "criterion": "Support to Overall PR Campaign Goals",
+    "description": "Media work contributes to campaign objectives. Look for coverage supporting key messages and helpful collaboration with account teams.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Media Relations Coordinator",
+  "template_type": "Role",
+  "focus": "Support of daily media activities, accurate media lists and documentation, coverage tracking and clipping, timely coordination and compliance with approved processes.",
+  "criteria": [
+   {
+    "criterion": "Support of Daily Media Outreach",
+    "description": "Helps the team run daily outreach. Look for reliable support, tasks completed without reminders and flexibility when priorities change.",
+    "weight": 1
+   },
+   {
+    "criterion": "Press Material Distribution",
+    "description": "Distributes press materials correctly and on time. Look for correct recipients, correct attachments and embargoes respected.",
+    "weight": 1
+   },
+   {
+    "criterion": "Media List Maintenance & Updates",
+    "description": "Keeps lists accurate and current. Look for verified contacts, outlet changes recorded and duplicates removed.",
+    "weight": 1
+   },
+   {
+    "criterion": "Tracking Media Coverage & Publications",
+    "description": "Records coverage promptly and completely. Look for daily or weekly updated trackers and no missing publications.",
+    "weight": 1
+   },
+   {
+    "criterion": "Media Monitoring & Clipping Reports",
+    "description": "Prepares accurate monitoring and clipping reports. Look for correct links, dates, outlets and reach figures, delivered on time.",
+    "weight": 1
+   },
+   {
+    "criterion": "Follow-up with Journalists (Under Supervision)",
+    "description": "Follows up with journalists as instructed. Look for polite, timely contact and accurate information passed on.",
+    "weight": 1
+   },
+   {
+    "criterion": "Accuracy of Media Databases & Documentation",
+    "description": "Maintains clear, organized records. Look for no errors, secure storage and easy retrieval by the team.",
+    "weight": 1
+   },
+   {
+    "criterion": "Timely Execution of Assigned Tasks",
+    "description": "Completes tasks by the deadline. Look for deadlines met and early warning when something is delayed.",
+    "weight": 1
+   },
+   {
+    "criterion": "Coordination with Specialists & Managers",
+    "description": "Works well with senior colleagues. Look for clear updates, questions asked early and instructions followed.",
+    "weight": 1
+   },
+   {
+    "criterion": "Organization of Media Requests & Schedules",
+    "description": "Manages interview requests, calendars and logistics. Look for no clashes or missed requests and well-prepared schedules.",
+    "weight": 1
+   },
+   {
+    "criterion": "Attention to Detail in Media Materials",
+    "description": "Spots errors before release. Look for correct names, titles, figures, dates and formatting in Arabic and English.",
+    "weight": 1
+   },
+   {
+    "criterion": "Responsiveness to Internal Requests",
+    "description": "Answers colleagues promptly. Look for fast acknowledgment and delivery of requests.",
+    "weight": 1
+   },
+   {
+    "criterion": "Compliance with Approved Messaging & Processes",
+    "description": "Follows approved messages and the agency’s processes. Look for approvals obtained and procedures followed.",
+    "weight": 1
+   },
+   {
+    "criterion": "Professional Communication with Media Contacts",
+    "description": "Communicates respectfully and professionally. Look for suitable tone, correct language and consistency.",
+    "weight": 1
+   },
+   {
+    "criterion": "Support to Overall Media Relations Objectives",
+    "description": "Overall contribution to the media team. Look for dependable support that helps the team deliver coverage.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Influencers' Marketing Manager",
+  "template_type": "Role",
+  "focus": "Influencer strategy and selection, campaign delivery, negotiation and budget control, performance analytics, brand and regulatory compliance, and risk management in the Saudi influencer market.",
+  "criteria": [
+   {
+    "criterion": "Influencer Strategy Development",
+    "description": "Builds influencer strategies linked to client goals, audiences and platforms. Look for clear objectives, a sound mix of macro, micro and niche creators and KPIs agreed with the client.",
+    "weight": 1
+   },
+   {
+    "criterion": "Influencer Selection Relevance & Fit",
+    "description": "Chooses creators whose audience, content and values fit the brand. Look for audience data checked, authentic engagement, brand-safe history and no selection by follower count alone.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality of Influencer Deliverables",
+    "description": "Content is on-brief, high quality and brand-safe. Look for creative standards met, messages correct and few revisions.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quantity of Influencer Activations",
+    "description": "Number of activations delivered against plan, with quality. Look for consistent delivery and no rushed or poor-fit activations.",
+    "weight": 1
+   },
+   {
+    "criterion": "Campaign Planning & Timelines",
+    "description": "Plans campaigns realistically and delivers to schedule. Look for briefing, approvals, posting and reporting dates met, with allowance for Saudi seasons such as Ramadan and national occasions.",
+    "weight": 1
+   },
+   {
+    "criterion": "Negotiation & Contract Management",
+    "description": "Secures fair rates and clear terms. Look for written agreements covering deliverables, usage rights, exclusivity, payment terms and approval rights, signed before work starts.",
+    "weight": 1
+   },
+   {
+    "criterion": "Budget Control & Cost Efficiency",
+    "description": "Delivers within budget and gets good value. Look for accurate tracking, rates benchmarked and cost per result monitored.",
+    "weight": 1
+   },
+   {
+    "criterion": "Execution & Coordination of Campaigns",
+    "description": "Manages creators, approvals and posting smoothly. Look for clear briefs, quick resolution of issues and campaigns that run without client escalation.",
+    "weight": 1
+   },
+   {
+    "criterion": "Monitoring Influencer Performance",
+    "description": "Tracks results during and after campaigns. Look for live monitoring, quick corrections and verification that deliverables were completed.",
+    "weight": 1
+   },
+   {
+    "criterion": "Reporting & Analytics Quality",
+    "description": "Reports are accurate, timely and insightful. Look for correct metrics, comparison against KPIs and clear recommendations for the next campaign.",
+    "weight": 1
+   },
+   {
+    "criterion": "Compliance with Brand Guidelines",
+    "description": "Content follows client brand rules and approved messaging. Look for pre-approval of content and no off-brand posts.",
+    "weight": 1
+   },
+   {
+    "criterion": "Coordination with PR & Content Teams",
+    "description": "Works with PR, content and creative teams. Look for aligned messaging, shared calendars and shared learning.",
+    "weight": 1
+   },
+   {
+    "criterion": "Risk Management & Reputation Control",
+    "description": "Identifies and manages risks. Look for creator background checks, advertising disclosure and license requirements followed in line with Saudi media regulations, and fast action on problems.",
+    "weight": 1
+   },
+   {
+    "criterion": "Creativity & Campaign Innovation",
+    "description": "Brings fresh ideas and formats. Look for original concepts that fit the Saudi audience and stand out from standard sponsored posts.",
+    "weight": 1
+   },
+   {
+    "criterion": "Contribution to Client Satisfaction",
+    "description": "Influencer work leaves clients satisfied. Look for client feedback, renewals and trust in the manager’s recommendations.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Influencer Marketing Coordinator",
+  "template_type": "Role",
+  "focus": "Influencer identification and fit, campaign coordination, relationship management, commercial discipline, client service, execution quality, reporting, and Saudi market relevance.",
+  "criteria": [
+   {
+    "criterion": "Influencer Research & Identification",
+    "description": "Identifies relevant influencers/KOLs based on audience, niche, platform, location and campaign objectives.",
+    "weight": 1
+   },
+   {
+    "criterion": "Influencer–Brand Fit",
+    "description": "Selects influencers whose audience, positioning and content style are appropriate for the client.",
+    "weight": 1
+   },
+   {
+    "criterion": "Saudi Market Knowledge",
+    "description": "Understands Saudi social media culture, local audiences, creators and market trends.",
+    "weight": 1
+   },
+   {
+    "criterion": "Influencer Relationship Management",
+    "description": "Builds and maintains professional relationships with influencers and their representatives.",
+    "weight": 1
+   },
+   {
+    "criterion": "Communication & Responsiveness",
+    "description": "Communicates clearly, professionally and promptly with influencers, managers and internal teams.",
+    "weight": 1
+   },
+   {
+    "criterion": "Campaign Coordination",
+    "description": "Coordinates campaigns from briefing through approvals, publishing and reporting.",
+    "weight": 1
+   },
+   {
+    "criterion": "Briefing & Instructions",
+    "description": "Communicates campaign requirements, deliverables, messaging, timelines and expectations clearly.",
+    "weight": 1
+   },
+   {
+    "criterion": "Negotiation & Commercial Awareness",
+    "description": "Negotiates rates and deliverables appropriately while protecting the interests of both the client and the agency.",
+    "weight": 1
+   },
+   {
+    "criterion": "Budget Management",
+    "description": "Works within approved influencer budgets and accurately tracks costs and commitments.",
+    "weight": 1
+   },
+   {
+    "criterion": "Campaign Deadline Management",
+    "description": "Keeps content, approvals, publishing dates and deliverables on schedule.",
+    "weight": 1
+   },
+   {
+    "criterion": "Content & Brand Compliance",
+    "description": "Ensures influencer content follows the approved brief, brand guidelines and agreed deliverables.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality Control",
+    "description": "Reviews influencer content carefully and identifies issues requiring correction.",
+    "weight": 1
+   },
+   {
+    "criterion": "Campaign Performance Tracking",
+    "description": "Accurately tracks reach, views, engagement, clicks, conversions and other agreed KPIs.",
+    "weight": 1
+   },
+   {
+    "criterion": "Reporting & Insights",
+    "description": "Produces clear campaign reports and identifies lessons and opportunities for improvement.",
+    "weight": 1
+   },
+   {
+    "criterion": "Influencer Performance Evaluation",
+    "description": "Evaluates influencers based on actual campaign performance rather than follower count alone.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Communication",
+    "description": "Keeps clients informed, responds professionally and manages expectations throughout campaigns.",
+    "weight": 1
+   },
+   {
+    "criterion": "Issue & Crisis Management",
+    "description": "Handles missed deadlines, poor content, disputes, negative feedback and unexpected issues effectively.",
+    "weight": 1
+   },
+   {
+    "criterion": "Organization & Documentation",
+    "description": "Maintains accurate influencer databases, agreements, deliverables, rates and campaign records.",
+    "weight": 1
+   },
+   {
+    "criterion": "Proactivity & Initiative",
+    "description": "Proactively suggests influencers, opportunities, trends and campaign ideas.",
+    "weight": 1
+   },
+   {
+    "criterion": "Contribution to Campaign Results",
+    "description": "Contributes to achieving client awareness, engagement, consideration or conversion objectives.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Events Manager",
+  "template_type": "Role",
+  "focus": "Event concept and planning, vendor and budget management, on-ground delivery, risk and contingency planning, guest experience and compliance in the Saudi events environment.",
+  "criteria": [
+   {
+    "criterion": "Event Strategy & Concept Development",
+    "description": "Creates concepts that serve the client’s objective and audience. Look for original, feasible ideas, cultural suitability and concepts that clients approve and remember.",
+    "weight": 1
+   },
+   {
+    "criterion": "Event Planning & Scheduling",
+    "description": "Plans events in detail. Look for complete run sheets, realistic timelines, clear responsibilities, and planning that allows for approvals and the Saudi seasonal calendar.",
+    "weight": 1
+   },
+   {
+    "criterion": "Vendor Sourcing & Management",
+    "description": "Selects and manages suppliers. Look for competitive quotes, reliable suppliers, clear contracts, and quality control of what is delivered.",
+    "weight": 1
+   },
+   {
+    "criterion": "Budget Planning & Cost Control",
+    "description": "Plans realistic budgets and controls spend. Look for accurate estimates, no unapproved overspend and reconciled final costs.",
+    "weight": 1
+   },
+   {
+    "criterion": "Execution Quality of Events",
+    "description": "Quality of delivery on the day. Look for smooth flow, stage, branding and venue as designed, and positive client and guest feedback.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quantity of Events Delivered",
+    "description": "Number of events delivered against plan and capacity, taking size and complexity into account. Look for consistent delivery without quality loss.",
+    "weight": 1
+   },
+   {
+    "criterion": "Risk & Contingency Planning",
+    "description": "Anticipates what could go wrong. Look for documented risk assessments, backup plans, safety and crowd management and permits arranged, including relevant approvals from authorities.",
+    "weight": 1
+   },
+   {
+    "criterion": "Stakeholder Coordination",
+    "description": "Aligns clients, venues, authorities, suppliers and internal teams. Look for clear communication, decisions made on time and no last-minute surprises.",
+    "weight": 1
+   },
+   {
+    "criterion": "On-ground Problem-solving",
+    "description": "Solves issues quickly during events. Look for calm decisions, quick fixes and problems hidden from guests.",
+    "weight": 1
+   },
+   {
+    "criterion": "Timeline Adherence",
+    "description": "Delivers each milestone on time. Look for approvals, production, set-up and doors-open times met.",
+    "weight": 1
+   },
+   {
+    "criterion": "Post-event Reporting & Evaluation",
+    "description": "Reviews results and learns. Look for timely reports, KPI results against objectives, guest feedback and lessons applied to the next event.",
+    "weight": 1
+   },
+   {
+    "criterion": "Compliance with Brand & Client Requirements",
+    "description": "Delivers to brand guidelines and client brief. Look for brand assets used correctly and client approvals obtained for all key elements.",
+    "weight": 1
+   },
+   {
+    "criterion": "Team Supervision During Events",
+    "description": "Directs staff, hosts and suppliers on site. Look for clear briefings, roles understood, fair workload and team morale under pressure.",
+    "weight": 1
+   },
+   {
+    "criterion": "Creativity & Guest Experience Quality",
+    "description": "Creates experiences guests remember. Look for thoughtful details, hospitality suited to Saudi culture, smooth guest journey and positive feedback.",
+    "weight": 1
+   },
+   {
+    "criterion": "Contribution to Client Satisfaction",
+    "description": "Events leave the client satisfied. Look for client feedback, repeat business, and trust in the manager’s judgment.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Events Coordinator",
+  "template_type": "Role",
+  "focus": "Event logistics and supplier follow-up, accurate execution of assigned tasks, checklist and timeline management, on-site responsiveness, documentation and professional conduct.",
+  "criteria": [
+   {
+    "criterion": "Event Logistics Coordination",
+    "description": "Coordinates logistics such as transport, venue, equipment and guest arrangements. Look for complete arrangements, on-time arrivals and no avoidable gaps.",
+    "weight": 1
+   },
+   {
+    "criterion": "Task Execution Accuracy",
+    "description": "Completes assigned tasks correctly. Look for tasks done as instructed and few errors.",
+    "weight": 1
+   },
+   {
+    "criterion": "Vendor & Supplier Follow-up",
+    "description": "Follows up with suppliers on quotes, deliveries and payments paperwork. Look for timely follow-up, confirmed bookings and suppliers who know exactly what is expected.",
+    "weight": 1
+   },
+   {
+    "criterion": "Timeline & Checklist Management",
+    "description": "Maintains checklists and timelines. Look for up-to-date checklists, milestones met and delays flagged early.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality of Event Setup & Execution Support",
+    "description": "Supports set-up and running of events to standard. Look for correct set-up against design, quality checks and issues fixed before guests arrive.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quantity of Assigned Tasks Completed",
+    "description": "Volume completed relative to expectations and workload. Look for steady completion and no recurring backlog.",
+    "weight": 1
+   },
+   {
+    "criterion": "On-site Responsiveness",
+    "description": "Responds quickly on the day. Look for availability, quick reaction to requests and calm handling of changes.",
+    "weight": 1
+   },
+   {
+    "criterion": "Documentation & Reporting",
+    "description": "Keeps accurate records. Look for complete files, attendance lists, supplier paperwork and post-event notes submitted on time.",
+    "weight": 1
+   },
+   {
+    "criterion": "Attention to Detail",
+    "description": "Notices small issues. Look for correct names, quantities, branding and timings, and items double-checked.",
+    "weight": 1
+   },
+   {
+    "criterion": "Coordination with Events Manager",
+    "description": "Works closely with the manager. Look for regular updates, instructions followed and issues raised early.",
+    "weight": 1
+   },
+   {
+    "criterion": "Communication Effectiveness",
+    "description": "Communicates clearly with team, suppliers and guests. Look for clear messages, correct language and good listening.",
+    "weight": 1
+   },
+   {
+    "criterion": "Compliance with Event Guidelines",
+    "description": "Follows event procedures, safety rules and client requirements. Look for compliance with brand and safety requirements and cooperation with venue and authority staff.",
+    "weight": 1
+   },
+   {
+    "criterion": "Problem Escalation & Support",
+    "description": "Raises problems at the right time and helps resolve them. Look for early escalation, helpful suggestions and no hidden issues.",
+    "weight": 1
+   },
+   {
+    "criterion": "Professional Conduct On-site",
+    "description": "Behaves professionally with guests, clients and suppliers. Look for respectful manner, appropriate appearance and conduct in line with Saudi customs.",
+    "weight": 1
+   },
+   {
+    "criterion": "Support to Successful Event Delivery",
+    "description": "Overall contribution to the event. Look for reliable support and positive feedback from the manager and team.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Creative & Social Media Manager / Digital Manager",
+  "template_type": "Role",
+  "focus": "Digital strategy, creative direction, social performance, client advisory, team leadership, quality control, and contribution to client and agency growth.",
+  "criteria": [
+   {
+    "criterion": "Digital Strategy & Planning",
+    "description": "Develops and executes effective digital/social strategies aligned with agency and client objectives.",
+    "weight": 1
+   },
+   {
+    "criterion": "Creative Direction",
+    "description": "Provides strong creative direction and translates briefs into compelling concepts.",
+    "weight": 1
+   },
+   {
+    "criterion": "Content Strategy",
+    "description": "Builds effective content pillars, formats, themes and channel strategies.",
+    "weight": 1
+   },
+   {
+    "criterion": "Social Media Performance",
+    "description": "Drives improvement in reach, engagement, audience growth and relevant channel outcomes.",
+    "weight": 1
+   },
+   {
+    "criterion": "Brand & Creative Quality",
+    "description": "Maintains high-quality, polished and brand-aligned creative output.",
+    "weight": 1
+   },
+   {
+    "criterion": "Trend Awareness & Innovation",
+    "description": "Identifies relevant digital trends and applies them appropriately to client work.",
+    "weight": 1
+   },
+   {
+    "criterion": "Platform Expertise",
+    "description": "Demonstrates strong knowledge of major social platforms and evolving platform features.",
+    "weight": 1
+   },
+   {
+    "criterion": "Campaign Concept Development",
+    "description": "Develops creative campaigns that support PR, marketing and business objectives.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Strategy & Advisory",
+    "description": "Provides strategic advice and constructively challenges client briefs when appropriate.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Communication & Confidence",
+    "description": "Communicates professionally and builds strong client confidence and relationships.",
+    "weight": 1
+   },
+   {
+    "criterion": "Team Leadership",
+    "description": "Guides, delegates, develops and holds the digital/creative team accountable.",
+    "weight": 1
+   },
+   {
+    "criterion": "Cross-functional Collaboration",
+    "description": "Works effectively with PR, Account Management, Content, Design, Influencer and other teams.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality Control",
+    "description": "Identifies errors, weak creative, inconsistent messaging and quality issues before delivery.",
+    "weight": 1
+   },
+   {
+    "criterion": "Performance Analytics & Insights",
+    "description": "Understands digital data and turns performance results into useful recommendations.",
+    "weight": 1
+   },
+   {
+    "criterion": "Commercial Awareness",
+    "description": "Understands client objectives, budgets, scope and the commercial value of digital activity.",
+    "weight": 1
+   },
+   {
+    "criterion": "Project & Deadline Management",
+    "description": "Manages multiple clients, campaigns, deliverables and deadlines effectively.",
+    "weight": 1
+   },
+   {
+    "criterion": "Problem Solving & Crisis Handling",
+    "description": "Handles campaign issues, negative feedback, social issues and client escalations effectively.",
+    "weight": 1
+   },
+   {
+    "criterion": "Ownership & Accountability",
+    "description": "Takes responsibility for outcomes rather than only completing assigned tasks.",
+    "weight": 1
+   },
+   {
+    "criterion": "People Development",
+    "description": "Develops team capabilities through coaching, feedback and knowledge sharing.",
+    "weight": 1
+   },
+   {
+    "criterion": "Contribution to Client & Agency Growth",
+    "description": "Contributes to client satisfaction, campaign success, retention and new business opportunities.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Digital Marketing Specialist",
+  "template_type": "Role",
+  "focus": "Digital channel management, content quality and consistency, community management, performance analysis, client communication, and contribution to client awareness and inquiries.",
+  "criteria": [
+   {
+    "criterion": "Content Planning & Scheduling",
+    "description": "Ability to plan, schedule, and publish content consistently across required digital channels.",
+    "weight": 1
+   },
+   {
+    "criterion": "Consistency & Reliability",
+    "description": "Keeps channels active and follows the content calendar without repeated delays, gaps, or follow-ups.",
+    "weight": 1
+   },
+   {
+    "criterion": "Content Quality & Accuracy",
+    "description": "Quality of published content, attention to detail, error-free execution, and adherence to brand standards.",
+    "weight": 1
+   },
+   {
+    "criterion": "Brand Consistency",
+    "description": "Ensures content, tone, visuals, messaging, and community responses remain aligned with the brand/client identity.",
+    "weight": 1
+   },
+   {
+    "criterion": "Community Management",
+    "description": "Responsiveness and professionalism when handling comments, messages, mentions, and audience interactions.",
+    "weight": 1
+   },
+   {
+    "criterion": "Audience Engagement",
+    "description": "Ability to create/support content that generates meaningful engagement such as comments, shares, saves, and interactions.",
+    "weight": 1
+   },
+   {
+    "criterion": "Audience Growth",
+    "description": "Contribution to healthy growth in followers and reach, with attention to audience quality rather than vanity metrics.",
+    "weight": 1
+   },
+   {
+    "criterion": "Performance Monitoring & Analytics",
+    "description": "Ability to monitor channel performance and understand key metrics such as reach, engagement, and growth.",
+    "weight": 1
+   },
+   {
+    "criterion": "Reporting Quality",
+    "description": "Produces clear, timely, useful performance reports rather than simply presenting numbers.",
+    "weight": 1
+   },
+   {
+    "criterion": "Insights & Recommendations",
+    "description": "Ability to translate performance data, trends, and observations into practical recommendations for improvement.",
+    "weight": 1
+   },
+   {
+    "criterion": "Digital Trends & Platform Knowledge",
+    "description": "Keeps up with platform updates, emerging trends, relevant formats, and digital best practices.",
+    "weight": 1
+   },
+   {
+    "criterion": "Campaign Support & Execution",
+    "description": "Effectiveness in supporting digital campaigns designed to generate awareness and inquiries for clients.",
+    "weight": 1
+   },
+   {
+    "criterion": "Competitor & Audience Research",
+    "description": "Quality and usefulness of competitor/audience research and ability to apply findings to content or strategy.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Communication",
+    "description": "Professionalism, responsiveness, clarity, follow-up, and ability to keep clients informed and confident.",
+    "weight": 1
+   },
+   {
+    "criterion": "Cross-functional Collaboration",
+    "description": "Effectiveness in working with the Content Producer, Account Teams, and other departments.",
+    "weight": 1
+   },
+   {
+    "criterion": "Ownership & Independence",
+    "description": "Ability to manage digital channels end-to-end with decreasing need for supervision or follow-up.",
+    "weight": 1
+   },
+   {
+    "criterion": "Prioritization & Time Management",
+    "description": "Ability to manage multiple channels, clients, deadlines, and competing requests without compromising quality.",
+    "weight": 1
+   },
+   {
+    "criterion": "Problem Solving & Initiative",
+    "description": "Identifies issues, proposes solutions, and takes appropriate action instead of waiting for instructions.",
+    "weight": 1
+   },
+   {
+    "criterion": "Flexibility & Team Support",
+    "description": "Willingness and ability to support wider agency priorities, including events and creative-related work when required.",
+    "weight": 1
+   },
+   {
+    "criterion": "Contribution to Business Results",
+    "description": "Extent to which digital activity contributes to client awareness, inquiries, campaign objectives, and overall account success.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Social Media Content Executive / Specialist",
+  "template_type": "Role",
+  "focus": "Consistent execution of social content, visual production (photography, video and editing), platform-specific adaptation, brand consistency, creative contribution, and quick, accurate turnaround.",
+  "criteria": [
+   {
+    "criterion": "Social Media Content Execution",
+    "description": "Prepares and executes content for the agency and clients' accounts in accordance with the content plan, and supports monthly planning and asset preparation. Look for content ready ahead of schedule, plans followed and required assets prepared without reminders.",
+    "weight": 1
+   },
+   {
+    "criterion": "Monthly Content Delivery",
+    "description": "Delivers the agreed monthly content requirements within the expected quantity and timelines. Look for monthly targets met, no gaps in the calendar and consistent output at busy periods.",
+    "weight": 1
+   },
+   {
+    "criterion": "Visual Content Quality",
+    "description": "Quality, creativity, composition and technical standard of the photography and video produced. Look for sharp, well-composed and well-lit work, polished finish and visuals that need little correction.",
+    "weight": 1
+   },
+   {
+    "criterion": "Photography & Visual Production",
+    "description": "Handles photography and shooting independently when required, including preparation and execution. Look for shot lists and equipment prepared, shoots completed efficiently and usable material delivered without repeat shoots.",
+    "weight": 1
+   },
+   {
+    "criterion": "Video Production & Editing",
+    "description": "Quality of video editing and ability to produce platform-ready content with suitable editing tools. Look for clean cuts, correct sound and captions, correct export settings and content ready to publish.",
+    "weight": 1
+   },
+   {
+    "criterion": "Platform-Specific Content Adaptation",
+    "description": "Adapts formats appropriately for Instagram, LinkedIn, X and TikTok rather than using the same format everywhere. Look for correct ratios, length and style per platform and content that suits each audience.",
+    "weight": 1
+   },
+   {
+    "criterion": "Brand Consistency",
+    "description": "Keeps visuals, tone, style and execution aligned with approved brand standards. Look for correct use of logos, colors, fonts and tone, and no off-brand content reaching the client.",
+    "weight": 1
+   },
+   {
+    "criterion": "Creative Thinking & Idea Contribution",
+    "description": "Quality and relevance of ideas offered in brainstorming, campaigns, events, and social initiatives, including visual references, mood boards, and creative directions. Look for ideas that are practical, fit the Saudi audience and move concepts towards execution.",
+    "weight": 1
+   },
+   {
+    "criterion": "Social Media Trend Awareness",
+    "description": "Awareness of current trends, formats and platform developments, and the ability to apply them appropriately. Look for trends used when they suit the brand, and cultural sensitivity to Saudi audiences and occasions.",
+    "weight": 1
+   },
+   {
+    "criterion": "Content Storytelling",
+    "description": "Communicates an idea, message or brand story effectively through visual and social content. Look for a clear message, strong opening hook, logical flow and content that holds attention.",
+    "weight": 1
+   },
+   {
+    "criterion": "Editing Turnaround & Responsiveness",
+    "description": "Completes assigned edits within agreed timelines, particularly quick-turnaround requests, and responds quickly to creative requests from the manager and other teams. Look for fast acknowledgment, reliable delivery times, and no chasing.",
+    "weight": 1
+   },
+   {
+    "criterion": "Revision Management",
+    "description": "Responds to feedback and applies revisions accurately without repeated errors or unnecessary delay. Look for feedback understood and applied correctly, few revision rounds and the same mistake not repeated.",
+    "weight": 1
+   },
+   {
+    "criterion": "Attention to Detail",
+    "description": "Accuracy in visual execution, spelling and on-screen text (Arabic and English), dimensions, formatting, branding and technical requirements before delivery. Look for work checked before submission and no errors found by the manager or client.",
+    "weight": 1
+   },
+   {
+    "criterion": "Deadline, Workload & Manager Coordination",
+    "description": "Manages multiple content requests, shoots, edits and deadlines, and keeps the Creative & Social Media Manager informed. Look for sensible prioritization, early warning of delays and clear communication and follow-through.",
+    "weight": 1
+   },
+   {
+    "criterion": "PR Arabia Social Media & Website Contribution",
+    "description": "Contribution to building and strengthening PR Arabia’s own social media presence and website content and visuals. Look for regular own-brand content, new ideas and visuals that improve the agency’s image.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Head of Internal Affairs",
+  "template_type": "Role",
+  "focus": "HR policy, Saudi labor-law compliance, employee relations, recruitment and onboarding, performance management, government coordination, confidentiality and organizational stability.",
+  "criteria": [
+   {
+    "criterion": "Policy Development & Implementation",
+    "description": "Develops and applies clear, current HR policies. Look for policies that align with Saudi Labor Law, are communicated to employees, and are applied consistently.",
+    "weight": 1
+   },
+   {
+    "criterion": "Compliance with Labor Laws & Regulations",
+    "description": "Ensures compliance with Saudi labor requirements. Look for correct contracts, working hours, leave, end-of-service benefits, wage protection, GOSI, Saudization requirements and no avoidable violations or penalties.",
+    "weight": 1
+   },
+   {
+    "criterion": "Employee Relations Management",
+    "description": "Handles grievances, discipline and conflicts fairly. Look for timely handling, documented process, trust from employees and issues resolved before they escalate.",
+    "weight": 1
+   },
+   {
+    "criterion": "Recruitment & Onboarding Effectiveness",
+    "description": "Hires quality people efficiently and onboards them well. Look for time to hire, quality of hire, a structured onboarding, and new hires who reach productivity quickly.",
+    "weight": 1
+   },
+   {
+    "criterion": "Performance Management Oversight",
+    "description": "Runs fair, timely appraisals. Look for objectives set, evaluations completed on schedule, consistent ratings and action plans for low and high performers.",
+    "weight": 1
+   },
+   {
+    "criterion": "Training & Development Initiatives",
+    "description": "Identifies skills gaps and delivers learning. Look for needs analysis, training delivered and measured, and development plans linked to evaluation results.",
+    "weight": 1
+   },
+   {
+    "criterion": "Quality of HR Documentation",
+    "description": "Maintains accurate and complete employee records. Look for correct contracts, personnel files, warnings and certificates that are retrievable and audit-ready.",
+    "weight": 1
+   },
+   {
+    "criterion": "Process Improvement & Automation",
+    "description": "Improves HR processes using systems. Look for fewer manual tasks, faster turnaround, use of HR and government platforms and improvements adopted by teams.",
+    "weight": 1
+   },
+   {
+    "criterion": "Cross-department Advisory Support",
+    "description": "Advises managers on people matters. Look for practical, timely and consistent advice that managers trust and follow.",
+    "weight": 1
+   },
+   {
+    "criterion": "Confidentiality & Ethical Conduct",
+    "description": "Protects sensitive employee and company information. Look for no leaks, fairness and integrity and compliance with personal data protection requirements.",
+    "weight": 1
+   },
+   {
+    "criterion": "Government & Administrative Coordination",
+    "description": "Manages dealings with labor, immigration and social insurance authorities and platforms. Look for timely renewals and transactions, accurate submissions and no lapses in permits or documents.",
+    "weight": 1
+   },
+   {
+    "criterion": "Workload Prioritization",
+    "description": "Manages multiple demands effectively. Look for clear priorities, urgent matters handled quickly and routine work not neglected.",
+    "weight": 1
+   },
+   {
+    "criterion": "Leadership & Decision-making",
+    "description": "Makes sound decisions and leads by example. Look for timely, fair decisions, willingness to take responsibility and respect from staff and management.",
+    "weight": 1
+   },
+   {
+    "criterion": "Contribution to Organizational Stability",
+    "description": "Helps keep the organization steady. Look for healthy retention, low avoidable conflict and a workplace where people know the rules.",
+    "weight": 1
+   },
+   {
+    "criterion": "HR Strategy Execution",
+    "description": "Turns HR strategy into action. Look for a clear plan, milestones met and links between HR initiatives and business needs.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Government Relations Admin",
+  "template_type": "Role",
+  "focus": "Accurate and timely handling of government platforms and official documents, regulatory compliance, follow-up, record-keeping and professional representation of the company.",
+  "criteria": [
+   {
+    "criterion": "Government Platform Handling Accuracy",
+    "description": "Uses government portals correctly. Look for correct data entry, correct transaction types and no errors that cause rejections or penalties.",
+    "weight": 1
+   },
+   {
+    "criterion": "Timely Processing of Official Documents",
+    "description": "Processes permits, visas, licenses, and certificates promptly. Look for turnaround times, no expired documents and renewals started early.",
+    "weight": 1
+   },
+   {
+    "criterion": "Compliance with Governmental Requirements",
+    "description": "Follows all applicable rules and requirements. Look for no fines or violations, updated records and awareness of changes in regulations.",
+    "weight": 1
+   },
+   {
+    "criterion": "Follow-up Efficiency",
+    "description": "Tracks transactions until completion. Look for a tracker, regular follow-up and no transactions left pending or forgotten.",
+    "weight": 1
+   },
+   {
+    "criterion": "Documentation & Record Keeping",
+    "description": "Keeps complete, organized official records. Look for files that are up to date, easy to find and ready for inspection.",
+    "weight": 1
+   },
+   {
+    "criterion": "Coordination with Authorities",
+    "description": "Deals with government offices and officials effectively. Look for clear communication, good working relationships and smooth in-person visits.",
+    "weight": 1
+   },
+   {
+    "criterion": "Internal Communication & Updates",
+    "description": "Keeps HR, finance and managers informed. Look for timely status updates, reminders on expiry dates and clear explanations of requirements.",
+    "weight": 1
+   },
+   {
+    "criterion": "Deadline Management",
+    "description": "Meets statutory and internal deadlines. Look for renewals and submissions done before due dates and early warnings.",
+    "weight": 1
+   },
+   {
+    "criterion": "Accuracy of Submissions",
+    "description": "Submits correct information and documents. Look for few rejections, correct attachments and consistent data across systems.",
+    "weight": 1
+   },
+   {
+    "criterion": "Issue Resolution with Authorities",
+    "description": "Solves problems with authorities. Look for quick follow-up, correct escalation, solutions found and documentation of outcomes.",
+    "weight": 1
+   },
+   {
+    "criterion": "Confidentiality Handling",
+    "description": "Protects personal and company data. Look for secure handling of passports, IDs, and access credentials, and no unauthorized sharing.",
+    "weight": 1
+   },
+   {
+    "criterion": "Knowledge of Regulations",
+    "description": "Understands requirements and procedures. Look for correct advice, awareness of recent changes and ability to explain steps to colleagues.",
+    "weight": 1
+   },
+   {
+    "criterion": "Support to Internal Departments",
+    "description": "Helps teams with official needs. Look for fast, helpful service and clear instructions to colleagues.",
+    "weight": 1
+   },
+   {
+    "criterion": "Professional Representation of the Company",
+    "description": "Represents the company well in public offices. Look for a courteous manner, appropriate appearance, and a good reputation with officials.",
+    "weight": 1
+   },
+   {
+    "criterion": "Reliability & Consistency",
+    "description": "Performs consistently over time. Look for dependable results, no repeated mistakes and minimal supervision needed.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Finance Manager",
+  "template_type": "Role",
+  "focus": "Financial control, reporting, cash flow, collections, client/project profitability, compliance, commercial support, risk management, and financial contribution to agency decision-making.",
+  "criteria": [
+   {
+    "criterion": "Financial Accuracy",
+    "description": "Maintains accurate and reliable financial records, transactions and financial information.",
+    "weight": 1
+   },
+   {
+    "criterion": "Financial Reporting",
+    "description": "Provides timely, accurate and understandable financial reports to management.",
+    "weight": 1
+   },
+   {
+    "criterion": "Budget Management",
+    "description": "Develops, monitors and controls company and departmental budgets.",
+    "weight": 1
+   },
+   {
+    "criterion": "Cash Flow Management",
+    "description": "Monitors cash position, forecasts requirements and proactively manages cash flow.",
+    "weight": 1
+   },
+   {
+    "criterion": "Accounts Receivable / Collections",
+    "description": "Effectively monitors outstanding invoices and supports timely client collections.",
+    "weight": 1
+   },
+   {
+    "criterion": "Accounts Payable Management",
+    "description": "Processes supplier and other obligations accurately and on time while managing cash responsibly.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Billing & Invoicing",
+    "description": "Ensures client invoices, billing schedules and supporting documentation are accurate and timely.",
+    "weight": 1
+   },
+   {
+    "criterion": "Project / Client Profitability",
+    "description": "Understands revenue, costs, margins and profitability by client/project where applicable.",
+    "weight": 1
+   },
+   {
+    "criterion": "Cost Control",
+    "description": "Identifies unnecessary costs, overspending and opportunities to improve financial efficiency.",
+    "weight": 1
+   },
+   {
+    "criterion": "Financial Forecasting",
+    "description": "Anticipates revenue, expenses, cash requirements and financial risks.",
+    "weight": 1
+   },
+   {
+    "criterion": "Commercial Business Understanding",
+    "description": "Understands agency revenue, retainers, projects, campaigns, suppliers and margins.",
+    "weight": 1
+   },
+   {
+    "criterion": "Management Advisory",
+    "description": "Provides management with useful financial insights and recommendations.",
+    "weight": 1
+   },
+   {
+    "criterion": "Internal Controls",
+    "description": "Maintains appropriate approval processes, documentation, segregation of duties and financial controls.",
+    "weight": 1
+   },
+   {
+    "criterion": "Compliance & Regulatory Management",
+    "description": "Ensures financial operations comply with applicable Saudi requirements, including VAT and e-invoicing.",
+    "weight": 1
+   },
+   {
+    "criterion": "Payroll & Employee-Related Finance",
+    "description": "Ensures payroll-related financial processes and employee payments are accurate and timely.",
+    "weight": 1
+   },
+   {
+    "criterion": "Audit Readiness",
+    "description": "Maintains organized records and supports internal or external audits efficiently.",
+    "weight": 1
+   },
+   {
+    "criterion": "Vendor & Supplier Management",
+    "description": "Manages the financial aspects of supplier relationships, payments, documentation and cost negotiations.",
+    "weight": 1
+   },
+   {
+    "criterion": "Financial Systems & Data Management",
+    "description": "Uses financial systems effectively and maintains reliable financial data.",
+    "weight": 1
+   },
+   {
+    "criterion": "Risk Identification & Problem Solving",
+    "description": "Identifies financial risks early and takes appropriate corrective action.",
+    "weight": 1
+   },
+   {
+    "criterion": "Confidentiality & Professional Integrity",
+    "description": "Handles sensitive financial information responsibly and demonstrates strong ethical judgment.",
+    "weight": 1
+   },
+   {
+    "criterion": "Cross-functional Collaboration",
+    "description": "Works effectively with HR, Account Management, Operations and senior management.",
+    "weight": 1
+   },
+   {
+    "criterion": "Responsiveness & Service Orientation",
+    "description": "Provides timely and practical support to internal teams and management without compromising controls.",
+    "weight": 1
+   },
+   {
+    "criterion": "Process Improvement",
+    "description": "Identifies inefficient processes and introduces practical improvements or automation.",
+    "weight": 1
+   },
+   {
+    "criterion": "Overall Financial Contribution to the Business",
+    "description": "Contributes to healthy cash flow, profitability, financial control and informed decision-making.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Senior Accountant",
+  "template_type": "Role",
+  "focus": "Accuracy of financial statements, regulatory and tax compliance, reporting and analysis, closing, review of accounting work, audit readiness and advisory support to management.",
+  "criteria": [
+   {
+    "criterion": "Oversight & Accuracy of Financial Statements",
+    "description": "Ensures statements are accurate and complete. Look for few adjustments after review, balanced reconciliations and statements that auditors accept.",
+    "weight": 1
+   },
+   {
+    "criterion": "Compliance with Accounting Standards & Regulations",
+    "description": "Applies applicable accounting standards and Saudi requirements, including VAT, zakat and e-invoicing. Look for correct treatment, timely filing and no penalties.",
+    "weight": 1
+   },
+   {
+    "criterion": "Financial Reporting & Analysis Quality",
+    "description": "Produces clear and useful reports. Look for timely management accounts, meaningful analysis and commentary that supports decisions.",
+    "weight": 1
+   },
+   {
+    "criterion": "Budget Monitoring & Variance Analysis",
+    "description": "Tracks actual results against budget. Look for variance explanations, early warnings and follow-up with budget owners.",
+    "weight": 1
+   },
+   {
+    "criterion": "Supervision & Review of Accounting Work",
+    "description": "Reviews and guides the work of accountants. Look for thorough review, errors caught and clear feedback.",
+    "weight": 1
+   },
+   {
+    "criterion": "Audit Coordination & Readiness",
+    "description": "Prepares for and supports audits. Look for complete schedules, quick responses to auditors and few audit adjustments.",
+    "weight": 1
+   },
+   {
+    "criterion": "Payroll Review & Approval Accuracy",
+    "description": "Reviews payroll before approval. Look for correct calculations, deductions and social insurance, agreement with HR data and payments on time.",
+    "weight": 1
+   },
+   {
+    "criterion": "Cash Flow Monitoring & Control",
+    "description": "Monitors cash position and forecasts. Look for updated forecasts, early notice of shortfalls and good control of payments and collections.",
+    "weight": 1
+   },
+   {
+    "criterion": "ERP & Accounting System Optimization",
+    "description": "Uses and improves the system. Look for correct set-up, useful reports, automation and consistent data.",
+    "weight": 1
+   },
+   {
+    "criterion": "Risk Identification & Financial Controls",
+    "description": "Identifies risks and maintains controls. Look for approval limits, segregation of duties and issues identified early.",
+    "weight": 1
+   },
+   {
+    "criterion": "Timely Month-end & Year-end Closing",
+    "description": "Closes on schedule. Look for closing calendar met, accurate cut-off and fewer late adjustments.",
+    "weight": 1
+   },
+   {
+    "criterion": "Advisory Support to Management",
+    "description": "Provides useful financial advice. Look for clear recommendations, client or project profitability insight and managers who seek advice.",
+    "weight": 1
+   },
+   {
+    "criterion": "Confidentiality & Data Governance",
+    "description": "Protects financial data. Look for restricted access, secure files and no disclosure of sensitive data.",
+    "weight": 1
+   },
+   {
+    "criterion": "Cross-department Financial Guidance",
+    "description": "Guides other departments on financial processes. Look for clear instructions, helpful explanations and fewer process errors from others.",
+    "weight": 1
+   },
+   {
+    "criterion": "Contribution to Financial Integrity & Decision-making",
+    "description": "Overall effect on reliability of finance and decisions. Look for numbers management trusts and decisions supported by sound data.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Accountant",
+  "template_type": "Role",
+  "focus": "Accuracy and timeliness of transactions, invoices, payments and payroll processing, compliance with accounting policies, reporting support and audit preparation.",
+  "criteria": [
+   {
+    "criterion": "Accuracy of Financial Records & Entries",
+    "description": "Records transactions correctly. Look for correct coding, balanced reconciliations and few corrections.",
+    "weight": 1
+   },
+   {
+    "criterion": "Timely Processing of Transactions",
+    "description": "Processes invoices, payments and entries on time. Look for no backlog and up-to-date books.",
+    "weight": 1
+   },
+   {
+    "criterion": "Compliance with Accounting Policies",
+    "description": "Follows policies and procedures. Look for correct approvals, supporting documents and policies applied consistently.",
+    "weight": 1
+   },
+   {
+    "criterion": "Invoice, Payment & Receivable Management",
+    "description": "Handles invoicing, supplier payments and collections follow-up. Look for accurate and timely invoices, supplier payments by due date and aged receivables followed up, with e-invoicing and VAT requirements met.",
+    "weight": 1
+   },
+   {
+    "criterion": "Payroll Processing Accuracy",
+    "description": "Prepares payroll correctly. Look for correct salaries, allowances, deductions and social insurance, with no avoidable corrections and payment dates met.",
+    "weight": 1
+   },
+   {
+    "criterion": "Budget Tracking & Reporting Support",
+    "description": "Helps track budgets and prepare reports. Look for accurate figures, timely updates and clear explanations of variances.",
+    "weight": 1
+   },
+   {
+    "criterion": "Financial Report Preparation Quality",
+    "description": "Prepares correct, clear reports. Look for accurate schedules, reconciled figures and few review comments.",
+    "weight": 1
+   },
+   {
+    "criterion": "Cost Control & Expense Monitoring",
+    "description": "Monitors expenses. Look for expenses within budget, unusual items flagged and cost-saving suggestions.",
+    "weight": 1
+   },
+   {
+    "criterion": "Audit Preparation & Documentation",
+    "description": "Prepares documents and schedules for audits. Look for complete, well-organized files and quick responses to auditor requests.",
+    "weight": 1
+   },
+   {
+    "criterion": "ERP & Accounting System Usage",
+    "description": "Uses the system correctly and efficiently. Look for correct postings, use of available functions and clean data.",
+    "weight": 1
+   },
+   {
+    "criterion": "Documentation & Filing Accuracy",
+    "description": "Files documents correctly. Look for supporting documents attached, retrievable files and a clear audit trail.",
+    "weight": 1
+   },
+   {
+    "criterion": "Responsiveness to Internal Requests",
+    "description": "Answers colleagues quickly. Look for prompt replies and requests resolved or clearly updated.",
+    "weight": 1
+   },
+   {
+    "criterion": "Time Management & Workload Prioritization",
+    "description": "Organizes work around deadlines. Look for month-end tasks completed on time and sensible prioritization.",
+    "weight": 1
+   },
+   {
+    "criterion": "Confidentiality & Data Protection",
+    "description": "Protects financial and personal data. Look for secure handling and no unauthorized disclosure.",
+    "weight": 1
+   },
+   {
+    "criterion": "Support to Overall Financial Operations",
+    "description": "Overall contribution to the finance team. Look for dependable work that allows the team to close and report on time.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Junior Accountant",
+  "template_type": "Role",
+  "focus": "Accurate data entry and bookkeeping, timely recording, filing and documentation, adherence to procedures, attention to detail and learning.",
+  "criteria": [
+   {
+    "criterion": "Accuracy of Data Entry & Bookkeeping",
+    "description": "Enters data correctly. Look for correct amounts, accounts, dates and few corrections.",
+    "weight": 1
+   },
+   {
+    "criterion": "Timely Recording of Transactions",
+    "description": "Records transactions promptly. Look for no backlog and entries up to date at month-end.",
+    "weight": 1
+   },
+   {
+    "criterion": "Invoice Preparation & Filing",
+    "description": "Prepares and files invoices accurately. Look for correct client details, amounts and tax information, filed with supporting documents.",
+    "weight": 1
+   },
+   {
+    "criterion": "Support in Payment Processing",
+    "description": "Helps prepare payments correctly. Look for correct supplier and bank details, approvals attached and no duplicate or wrong payments.",
+    "weight": 1
+   },
+   {
+    "criterion": "Expense Tracking Accuracy",
+    "description": "Tracks expenses and claims properly. Look for receipts matched, correct categories and a clear expense record.",
+    "weight": 1
+   },
+   {
+    "criterion": "Documentation & Record Keeping",
+    "description": "Keeps records organized. Look for complete files, correct naming and easy retrieval.",
+    "weight": 1
+   },
+   {
+    "criterion": "ERP Data Entry & System Compliance",
+    "description": "Uses the ERP properly. Look for correct postings, use of the right modules, and no unauthorized workarounds.",
+    "weight": 1
+   },
+   {
+    "criterion": "Adherence to Accounting Procedures",
+    "description": "Follows procedures and approvals. Look for the steps followed, the authorization obtained, and the questions asked when unsure.",
+    "weight": 1
+   },
+   {
+    "criterion": "Responsiveness to Supervisor Instructions",
+    "description": "Acts on instructions promptly. Look for clear understanding, tasks done as requested and clarifications sought early.",
+    "weight": 1
+   },
+   {
+    "criterion": "Attention to Detail",
+    "description": "Notices and avoids errors. Look for double-checked figures and few repeated mistakes.",
+    "weight": 1
+   },
+   {
+    "criterion": "Deadline Compliance",
+    "description": "Meets deadlines. Look for tasks completed on time and for early warnings of delays.",
+    "weight": 1
+   },
+   {
+    "criterion": "Learning Agility & Skill Development",
+    "description": "Learns and improves. Look for feedback applied, new skills gained and growing independence.",
+    "weight": 1
+   },
+   {
+    "criterion": "Team Collaboration",
+    "description": "Works well with the team. Look for willingness to help, good communication and respect for colleagues.",
+    "weight": 1
+   },
+   {
+    "criterion": "Confidentiality Handling",
+    "description": "Protects sensitive information. Look for discretion and secure handling of documents.",
+    "weight": 1
+   },
+   {
+    "criterion": "Support to Daily Accounting Operations",
+    "description": "Overall contribution to daily work. Look for dependable support that helps the department run smoothly.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "General Factors (Behavioral)",
+  "template_type": "Behavioral",
+  "focus": "Professional conduct, reliability, teamwork, integrity and cultural fit, applied to all roles in the company (same 15 criteria as the live evaluation system).",
+  "criteria": [
+   {
+    "criterion": "Attendance & Punctuality",
+    "description": "Arrives on time and attends consistently. Look for attendance records, advance notice of absence and no pattern of lateness, including during Ramadan working hours.",
+    "weight": 1
+   },
+   {
+    "criterion": "Commitment to Working Hours & Availability",
+    "description": "Respects working hours and is reachable when needed. Look for staying through agreed hours, availability for urgent work and no unapproved long absences.",
+    "weight": 1
+   },
+   {
+    "criterion": "Professional Appearance & Personal Hygiene",
+    "description": "Presents professionally according to company dress code and Saudi workplace norms. Look for appropriate dress, neat appearance and good personal hygiene.",
+    "weight": 1
+   },
+   {
+    "criterion": "Communication Clarity & Responsiveness",
+    "description": "Communicates clearly and replies promptly. Look for clear emails and messages, timely replies, and good listening.",
+    "weight": 1
+   },
+   {
+    "criterion": "Respectful Behavior & Workplace Etiquette",
+    "description": "Treats everyone with respect. Look for courtesy, appropriate language, respect for different views and for Saudi customs and prayer times.",
+    "weight": 1
+   },
+   {
+    "criterion": "Teamwork & Collaboration",
+    "description": "Works well with others. Look for sharing information, helping colleagues and supporting team goals above personal credit.",
+    "weight": 1
+   },
+   {
+    "criterion": "Accountability & Ownership of Responsibilities",
+    "description": "Takes responsibility for work and results. Look for admitting mistakes, fixing them and not blaming others.",
+    "weight": 1
+   },
+   {
+    "criterion": "Adherence to Company Policies & Procedures",
+    "description": "Follows company rules. Look for policies followed, approvals obtained and no repeated policy breaches.",
+    "weight": 1
+   },
+   {
+    "criterion": "Alignment with Company Culture & Values",
+    "description": "Behaves consistently with company values. Look for positive attitude, support for company goals and conduct matching the agency’s standards.",
+    "weight": 1
+   },
+   {
+    "criterion": "Ethical Conduct & Integrity",
+    "description": "Acts honestly and fairly. Look for honesty with clients and colleagues, confidentiality and no conflicts of interest.",
+    "weight": 1
+   },
+   {
+    "criterion": "Adaptability & Openness to Change",
+    "description": "Responds well to change. Look for acceptance of new tools, processes and priorities and a flexible attitude.",
+    "weight": 1
+   },
+   {
+    "criterion": "Initiative & Proactive Behavior",
+    "description": "Acts without waiting to be told. Look for suggesting improvements, spotting problems early and taking on extra tasks when needed.",
+    "weight": 1
+   },
+   {
+    "criterion": "Stress Management & Emotional Professionalism",
+    "description": "Stays composed under pressure. Look for calm responses, controlled reactions to criticism and no emotional outbursts.",
+    "weight": 1
+   },
+   {
+    "criterion": "Respect for Reporting Lines & Authority",
+    "description": "Respects structure and decisions. Look for raising concerns through the right channels and following instructions once decisions are made.",
+    "weight": 1
+   },
+   {
+    "criterion": "Willingness to Learn & Self-development",
+    "description": "Seeks to improve. Look for asking for feedback, attending training and applying new skills.",
+    "weight": 1
+   }
+  ]
+ },
+ {
+  "template_name": "Project Criteria",
+  "template_type": "Project",
+  "focus": "Standard criteria rated for each project in project-based evaluations (from the previous evaluation system's job responsibilities).",
+  "criteria": [
+   {
+    "criterion": "Planning & Preparation",
+    "description": "Plans the project well before execution: clear brief, timeline, resources and approvals in place. Look for realistic plans and few last-minute surprises.",
+    "weight": 1
+   },
+   {
+    "criterion": "Pitching & Proposals",
+    "description": "Quality of the pitch or proposal behind the project: insight, creative idea, clarity and realistic costing.",
+    "weight": 1
+   },
+   {
+    "criterion": "Execution & Implementation",
+    "description": "Delivers the agreed activities as planned and to standard. Look for smooth execution, issues handled on the spot and the client's objectives met.",
+    "weight": 1
+   },
+   {
+    "criterion": "Cross-functional coordination",
+    "description": "Works with media, influencer, events, creative and finance teams on the project. Look for clear briefs, timely hand-offs and minimal friction.",
+    "weight": 1
+   },
+   {
+    "criterion": "Campaign oversight",
+    "description": "Keeps control of the campaign or project from start to finish: tracking progress, quality and risks, and adjusting when needed.",
+    "weight": 1
+   },
+   {
+    "criterion": "Time management",
+    "description": "Meets the project's deadlines and milestones, and gives early warning when something will slip.",
+    "weight": 1
+   },
+   {
+    "criterion": "Deliverables – Quantity",
+    "description": "Volume of deliverables produced for the project against what was planned and contracted.",
+    "weight": 1
+   },
+   {
+    "criterion": "Deliverables – Quality",
+    "description": "Accuracy, polish and brand alignment of the project's deliverables in Arabic and English; low rework after client review.",
+    "weight": 1
+   },
+   {
+    "criterion": "Problem Solving",
+    "description": "Handles problems that arise during the project calmly and practically, with solutions rather than escalation of every issue.",
+    "weight": 1
+   },
+   {
+    "criterion": "Client Satisfaction",
+    "description": "The client's satisfaction with the project: feedback, approvals first time, repeat business and how concerns were handled.",
+    "weight": 1
+   },
+   {
+    "criterion": "Budget Control",
+    "description": "Keeps the project within budget: tracks costs and third-party spend, manages scope changes commercially and avoids overruns.",
+    "weight": 1
+   },
+   {
+    "criterion": "Reporting",
+    "description": "Accurate, timely and useful project reporting, including results and insights the client can use.",
+    "weight": 1
+   }
+  ]
+ }
+]

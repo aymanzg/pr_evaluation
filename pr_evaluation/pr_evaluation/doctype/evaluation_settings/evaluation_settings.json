@@ -1,0 +1,151 @@
+{
+ "actions": [],
+ "creation": "2026-12-02 21:00:00.000000",
+ "modified": "2026-12-02 21:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "module": "PR Evaluation",
+ "name": "Evaluation Settings",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "field_order": [
+  "weights_section",
+  "role_weight",
+  "behavioral_weight",
+  "column_break_w",
+  "behavioral_template",
+  "project_template",
+  "default_template",
+  "rules_section",
+  "low_score_threshold",
+  "review_after_days",
+  "column_break_r",
+  "allow_indirect_reports",
+  "prevent_overlap"
+ ],
+ "fields": [
+  {
+   "fieldname": "weights_section",
+   "fieldtype": "Section Break",
+   "label": "Score Weights"
+  },
+  {
+   "fieldname": "role_weight",
+   "fieldtype": "Percent",
+   "label": "Role Criteria Weight",
+   "default": "75",
+   "reqd": 1,
+   "description": "Share of the final score that comes from the role-specific criteria."
+  },
+  {
+   "fieldname": "behavioral_weight",
+   "fieldtype": "Percent",
+   "label": "Behavioral Weight",
+   "default": "25",
+   "reqd": 1,
+   "description": "Share of the final score that comes from the general / behavioral factors."
+  },
+  {
+   "fieldname": "column_break_w",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "behavioral_template",
+   "fieldtype": "Link",
+   "label": "Behavioral Template",
+   "options": "Evaluation Template",
+   "description": "General factors applied to every role."
+  },
+  {
+   "fieldname": "project_template",
+   "fieldtype": "Link",
+   "label": "Project Criteria Template",
+   "options": "Evaluation Template",
+   "description": "Standard criteria added for every project in project-based evaluations."
+  },
+  {
+   "fieldname": "default_template",
+   "fieldtype": "Link",
+   "label": "Fallback Role Template",
+   "options": "Evaluation Template",
+   "description": "Used when an employee's designation is not linked to any role template."
+  },
+  {
+   "fieldname": "rules_section",
+   "fieldtype": "Section Break",
+   "label": "Rules"
+  },
+  {
+   "fieldname": "low_score_threshold",
+   "fieldtype": "Int",
+   "label": "Low Score Threshold",
+   "default": "2",
+   "description": "Ratings at or below this value need evidence and an action plan row."
+  },
+  {
+   "fieldname": "review_after_days",
+   "fieldtype": "Int",
+   "label": "Review After (Days)",
+   "default": "60",
+   "description": "Default review date for action plan rows (30–90 days recommended)."
+  },
+  {
+   "fieldname": "column_break_r",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "allow_indirect_reports",
+   "fieldtype": "Check",
+   "label": "Managers Can Evaluate Indirect Reports",
+   "default": "1"
+  },
+  {
+   "fieldname": "prevent_overlap",
+   "fieldtype": "Check",
+   "label": "Prevent Overlapping Evaluations",
+   "default": "1"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "HR Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Evaluation Admin",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "Employee",
+   "read": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "links": [],
+ "issingle": 1
+}
