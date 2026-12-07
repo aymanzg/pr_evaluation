@@ -9,7 +9,7 @@ const items = computed(() => NAV.filter((n) => !n.admin || store.boot?.is_admin)
 </script>
 
 <template>
-  <aside class="sticky top-0 hidden h-screen w-[72px] shrink-0 flex-col items-center gap-4 px-4 pb-6 pt-6 md:flex">
+  <aside class="sticky top-0 z-40 hidden h-screen w-[72px] shrink-0 flex-col items-center gap-4 px-4 pb-6 pt-6 md:flex">
     <router-link v-for="n in items" :key="n.to" :to="n.to" custom v-slot="{ href, navigate, isActive, isExactActive }">
       <a
         :href="href"
